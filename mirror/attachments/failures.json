@@ -7,5 +7,14 @@
       "Dockerfile"
     ],
     "attempts": 1
+  },
+  {
+    "url": "https://github.com/composer/composer/releases/download/$...，并非真实附件。",
+    "status": null,
+    "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 45-52: ordinal not in range(128)",
+    "sources": [
+      "VERIFY-RECHECK.json"
+    ],
+    "attempts": 4
   }
 ]

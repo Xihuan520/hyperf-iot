@@ -1,0 +1,43 @@
+{
+  "upstream": "bufanyun/hyperf-iot",
+  "target": "Xihuan520/hyperf-iot",
+  "run_id": "finalrepair-20270101-044154",
+  "default_branch": "master",
+  "mirror_sha": "407a4e269552d16efeda1862eaac5d3b47cb0529",
+  "tag": "archive-finalrepair-20270101-044154",
+  "release_url": "https://github.com/Xihuan520/hyperf-iot/releases/tag/archive-finalrepair-20270101-044154",
+  "verify_rc": 0,
+  "verify_ok": true,
+  "failures": [],
+  "warnings": [
+    "push-mirror-branch",
+    "default-merge-commit"
+  ],
+  "stats": {
+    "branches": 4,
+    "tags": 0,
+    "issues": 1,
+    "pull_requests": 1,
+    "issue_comments": 2,
+    "pr_reviews": 0,
+    "pr_review_comments": 0,
+    "timeline_events": 3,
+    "releases": 0,
+    "release_assets": 0,
+    "forks": 16,
+    "contributors": 1,
+    "labels": 9,
+    "actions_runs": 0,
+    "metadata_errors": 0,
+    "has_pages": true,
+    "license": "Apache-2.0"
+  },
+  "attachments": {
+    "urls_total": 1419,
+    "candidate_attachments": 2,
+    "downloaded_or_cached": 0,
+    "failed": 2,
+    "bytes": 0
+  },
+  "status": "complete-with-warnings"
+}

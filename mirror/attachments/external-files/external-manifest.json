@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T17:46:09Z",
+  "generated_at": "2026-12-31T20:45:23Z",
   "candidates": 273,
   "ok": 123,
   "failed_or_skipped": 150,
@@ -73,7 +73,7 @@
       "sha256": "0b18477585e85bf738eadd80eddc5a1249cb7d2fc31b8dab94b9ff01b92f3928",
       "local_path": "attachments/external-files/20ce568c99e7231d-162041_4f4c0b7c_5102272.png",
       "error": null,
-      "cached": false
+      "cached": true
     },
     {
       "url": "https://images.gitee.com/uploads/images/2021/0106/162247_3a970594_5102272.png",
@@ -87,7 +87,7 @@
       "sha256": "9b9ce2579aa544e2fac6da0c0573aeadc8294785c7402b9ee14f3a5c4bb28482",
       "local_path": "attachments/external-files/1d134772fd39b4a8-162247_3a970594_5102272.png",
       "error": null,
-      "cached": false
+      "cached": true
     },
     {
       "url": "https://images.gitee.com/uploads/images/2021/0121/222810_ac5b4081_5102272.png",
@@ -101,7 +101,7 @@
       "sha256": "7b28ae7e7a8881ce5b8014d4fbe7dd8ff024817be025d2f1e2d980f6654c79a0",
       "local_path": "attachments/external-files/8938bf0419798206-222810_ac5b4081_5102272.png",
       "error": null,
-      "cached": false
+      "cached": true
     },
     {
       "url": "https://images.gitee.com/uploads/images/2021/0121/223906_91c88661_5102272.png",
@@ -115,7 +115,7 @@
       "sha256": "90ab12f54f4a81c324c88585b46896a07160cf4bcaa923565dd81ee9bc500d77",
       "local_path": "attachments/external-files/3770abbc669e02ab-223906_91c88661_5102272.png",
       "error": null,
-      "cached": false
+      "cached": true
     },
     {
       "url": "https://images.gitee.com/uploads/images/2021/0121/223959_3bfccce8_5102272.png",
@@ -129,7 +129,7 @@
       "sha256": "7c9e3d9823381b32471c2900b81dbb0c53cdd633e626ead999cfa04696ad11dc",
       "local_path": "attachments/external-files/9e8f18c0bd06e7d5-223959_3bfccce8_5102272.png",
       "error": null,
-      "cached": false
+      "cached": true
     },
     {
       "url": "https://images.gitee.com/uploads/images/2021/0121/224122_453e8cf9_5102272.png",
@@ -143,7 +143,7 @@
       "sha256": "f3a5fad19d9c8243d0ba131ecd199e81dc26e492c8506df9605a0f8cfdb74b41",
       "local_path": "attachments/external-files/6e3b63e3412c5175-224122_453e8cf9_5102272.png",
       "error": null,
-      "cached": false
+      "cached": true
     },
     {
       "url": "https://img.yzcdn.cn/vant/gradient-circle-black.png",
@@ -157,7 +157,7 @@
       "sha256": "7d8806d429c011d44623674ff6df3d9a4d55030cd2504b660ca5b09694263641",
       "local_path": "attachments/external-files/03e1c7d6fe617a4a-gradient-circle-black.png",
       "error": null,
-      "cached": false
+      "cached": true
     },
     {
       "url": "https://img.yzcdn.cn/vant/gradient-circle-white.png",
@@ -171,7 +171,7 @@
       "sha256": "8ab7f9242f5ff01e93a40744e7f49ae69e3f5838c69f0caa4d573f0f2c75cfc7",
       "local_path": "attachments/external-files/d97940b70a7d35f9-gradient-circle-white.png",
       "error": null,
-      "cached": false
+      "cached": true
     },
     {
       "url": "https://m.10010.com/favicon.ico?v=",
@@ -185,7 +185,7 @@
       "sha256": "4971cfe23fb3f442cde587d4c9f334a65720351a1b1d9f191bf6e7c4ed741709",
       "local_path": "attachments/external-files/be323c0f62b76a92-favicon.ico",
       "error": null,
-      "cached": false
+      "cached": true
     },
     {
       "url": "https://m.10010.com/queen/static/images/tencent/heroes-invincible/images/share-img.jpg",
@@ -199,7 +199,7 @@
       "sha256": "4875e07c0ae377c1fbc5bee55b1edd293b6abdfa386fc8806571f2f0fdce6c0c",
       "local_path": "attachments/external-files/03095d4189f73f48-share-img.jpg",
       "error": null,
-      "cached": false
+      "cached": true
     },
     {
       "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/0214_9549db9bf81562fe756e9cf3a33f2300.jpg",
@@ -213,7 +213,7 @@
       "sha256": "d963a73ecea26eb2719c336fad351f921d30f5c22ba94bf79d632d7eb978732a",
       "local_path": "attachments/external-files/d69ddde63b766de2-0214_9549db9bf81562fe756e9cf3a33f2300.jpg",
       "error": null,
-      "cached": false
+      "cached": true
     },
     {
       "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/1008_05_be9fb037f8fc8537892d2c71e5c7e104.jpg",
@@ -227,7 +227,7 @@
       "sha256": "b8bfdd4c56824584edd0d0245ed055a5724d352afde8a7bd857800c718b87f67",
       "local_path": "attachments/external-files/e7ebbe876f7faabe-1008_05_be9fb037f8fc8537892d2c71e5c7e104.jpg",
       "error": null,
-      "cached": false
+      "cached": true
     },
     {
       "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/1008_06_bd88c1fbe35b7754d348f7f90abd0997.jpg",
@@ -241,7 +241,7 @@
       "sha256": "ba6380c1e508e322062a3c372599d9856a885fb4ee868f2114462ad2f44628bc",
       "local_path": "attachments/external-files/a8995a9e9c74abdb-1008_06_bd88c1fbe35b7754d348f7f90abd0997.jpg",
       "error": null,
-      "cached": false
+      "cached": true
     },
     {
       "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/1008_07_531d4734f2c407c4e3918fcd8e0d8917.jpg",
@@ -255,7 +255,7 @@
       "sha256": "abe7fe31e4ecd087deffe36b9c005d6039bf3d7921f4bd076f5267c048776bf5",
       "local_path": "attachments/external-files/db4a0e50aaa35d00-1008_07_531d4734f2c407c4e3918fcd8e0d8917.jpg",
       "error": null,
-      "cached": false
+      "cached": true
     },
     {
       "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/1008_08_48c3221e3c05fb647c219d0ac8bbf6ce.jpg",
@@ -269,7 +269,7 @@
       "sha256": "df822127152a681f933a01bd595561ad99b944438faf57e6dda94c236531b4e9",
       "local_path": "attachments/external-files/8f7ff7a452e2787b-1008_08_48c3221e3c05fb647c219d0ac8bbf6ce.jpg",
       "error": null,
-      "cached": false
+      "cached": true
     },
     {
       "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/1008_09_6f392fd022ee0dd03fa98f6f53fdbec9.jpg",
@@ -283,7 +283,7 @@
       "sha256": "e2e6bb9f1b5b1fd3ffdef6934abb67c639c7835f2a20571b796983787ca4f497",
       "local_path": "attachments/external-files/c255aee2ca2267d7-1008_09_6f392fd022ee0dd03fa98f6f53fdbec9.jpg",
       "error": null,
-      "cached": false
+      "cached": true
     },
     {
       "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/1008_10_825f788bc067e3c088e8f7b29045f40c.jpg",
@@ -297,7 +297,7 @@
       "sha256": "0d1951b68aaeab98efe3bab45558945432b28d510bd5322b7251849bf4dd87c8",
       "local_path": "attachments/external-files/310d7ebda68c82b8-1008_10_825f788bc067e3c088e8f7b29045f40c.jpg",
       "error": null,
-      "cached": false
+      "cached": true
     },
     {
       "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/20201023【通用】l卡落地页2020移动端_11_f53a79b794c531f75573c18cf8b1f8c8.jpg",
@@ -577,7 +577,7 @@
       "sha256": "49bc3fec80052d17450499df679341fea9c97027e3fa68be20179ba4cd1f34a2",
       "local_path": "attachments/external-files/fe0cd9229498afd7-albk_02_268934f014f0447bd7da47af676b237d.jpg",
       "error": null,
-      "cached": false
+      "cached": true
     },
     {
       "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/albk_03_22086c2b4b450744cfb66f926eb7ff4f.jpg",
@@ -591,7 +591,7 @@
       "sha256": "c8048ac8ae64c8a6c905dbb1b017fc482a763c5b52bec11bc18f8694bb413dae",
       "local_path": "attachments/external-files/ac3ba83314ed96dd-albk_03_22086c2b4b450744cfb66f926eb7ff4f.jpg",
       "error": null,
-      "cached": false
+      "cached": true
     },
     {
       "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/albk_04_f3d6eead7e0eb7103d19ed7befb4aad4.jpg",
@@ -605,7 +605,7 @@
       "sha256": "8901b2cf332b016193bd4a94a4b66d12f990a8c5486c22f8e6ede8b1454acb84",
       "local_path": "attachments/external-files/5346a91b4b30365a-albk_04_f3d6eead7e0eb7103d19ed7befb4aad4.jpg",
       "error": null,
-      "cached": false
+      "cached": true
     },
     {
       "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/albk_05_48363bf7c25ed098d23ceccee38dde8d.jpg",
@@ -619,7 +619,7 @@
       "sha256": "14f67434f158a1d85992faae8de01ffe76fe9cd445fac47002bbc31823aaca83",
       "local_path": "attachments/external-files/cc5f65944a01c0ca-albk_05_48363bf7c25ed098d23ceccee38dde8d.jpg",
       "error": null,
-      "cached": false
+      "cached": true
     },
     {
       "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/albk_06_937909b16417cc23709ead173507bf26.jpg",
@@ -633,7 +633,7 @@
       "sha256": "b7ba467920466a03717af662bf9c0dcacc7c9940e9509f935c036ce7766e3c6c",
       "local_path": "attachments/external-files/c3626360c92e06c4-albk_06_937909b16417cc23709ead173507bf26.jpg",
       "error": null,
-      "cached": false
+      "cached": true
     },
     {
       "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/albk_07_c19d49653e904eac54e544027425cc49.jpg",
@@ -661,7 +661,7 @@
       "sha256": "f95cef9569d0f389011251973005a3f584a3aa860ec3afcd05253651445bab6e",
       "local_path": "attachments/external-files/62d8631c3557de9e-d_02_fd99fa4663fef3df9cfcdce13b5c8e9b.jpg",
       "error": null,
-      "cached": false
+      "cached": true
     },
     {
       "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/ding_04_486ce3937efa6488a88a69136b83177a.jpg",
@@ -675,7 +675,7 @@
       "sha256": "f0861569f5b61037ec035f97bf1e724b1d721c66bab06b5916a7205d33ab537e",
       "local_path": "attachments/external-files/812f43fb9f654f96-ding_04_486ce3937efa6488a88a69136b83177a.jpg",
       "error": null,
-      "cached": false
+      "cached": true
     },
     {
       "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/mybk_02_1afb96146de89820e7395ac495d0503f.jpg",
@@ -689,7 +689,7 @@
       "sha256": "39cfe80f63d2c827996151739ee9be826a40a2cde8fd52456d164d1aef33bb69",
       "local_path": "attachments/external-files/752b4b7c67333445-mybk_02_1afb96146de89820e7395ac495d0503f.jpg",
       "error": null,
-      "cached": false
+      "cached": true
     },
     {
       "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/mybk_03_7cae2c4015b1e74cd0eeec49df4f558e.jpg",
@@ -703,7 +703,7 @@
       "sha256": "95d733a0f10aad911d3f0d60774012521373ce3c9f82d6529e19b1dc45ac98a9",
       "local_path": "attachments/external-files/3a9ecc1162c9e0c4-mybk_03_7cae2c4015b1e74cd0eeec49df4f558e.jpg",
       "error": null,
-      "cached": false
+      "cached": true
     },
     {
       "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/mybk_04_c428c497f4d9798d705ffe2f2b8ba691.jpg",
@@ -717,7 +717,7 @@
       "sha256": "20c8863f4d3436cccfa338d04d7a290d571c781708cf0804ffe1656fe820688d",
       "local_path": "attachments/external-files/b95a0693981c799e-mybk_04_c428c497f4d9798d705ffe2f2b8ba691.jpg",
       "error": null,
-      "cached": false
+      "cached": true
     },
     {
       "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/mybk_05_5fb3a35e75b43b47df247c6db4d2a74e.jpg",
@@ -731,7 +731,7 @@
       "sha256": "1b006b6a69e0b8b063d759546c41cb94a493a536d0e57bfa3a6eb151c6ec3fb3",
       "local_path": "attachments/external-files/48ef098ad8524b04-mybk_05_5fb3a35e75b43b47df247c6db4d2a74e.jpg",
       "error": null,
-      "cached": false
+      "cached": true
     },
     {
       "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/mybk_06_2cfdf1a8650b51718c8e44c4b6e9b2d5.jpg",
@@ -745,7 +745,7 @@
       "sha256": "41653e15c9879f2ab52c5d66fb5f2c87710f006598d216c1c879ac581fc44cd5",
       "local_path": "attachments/external-files/1891a934c4e14246-mybk_06_2cfdf1a8650b51718c8e44c4b6e9b2d5.jpg",
       "error": null,
-      "cached": false
+      "cached": true
     },
     {
       "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/studyCard_04_6c9814aff9e16ae735113507a3994c08.jpg",
@@ -759,7 +759,7 @@
       "sha256": "02e9a7fef89f4728d186bb782245794eae937f85b66b654d47c6ce9994d4517a",
       "local_path": "attachments/external-files/c043c0d84afa509c-studyCard_04_6c9814aff9e16ae735113507a3994c08.jpg",
       "error": null,
-      "cached": false
+      "cached": true
     },
     {
       "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/studyCard_05_cd8aaac2fb0c917d61438041a17081da.jpg",
@@ -773,7 +773,7 @@
       "sha256": "28ec281fe89ee117f3cb892841cbc140575969b8c0eb2449e7fe4603ac5d6a85",
       "local_path": "attachments/external-files/e90c4cd4082380bf-studyCard_05_cd8aaac2fb0c917d61438041a17081da.jpg",
       "error": null,
-      "cached": false
+      "cached": true
     },
     {
       "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/studyCard_06_5fdafd1f4b7fe7d591ccd233d2068b05.jpg",
@@ -787,7 +787,7 @@
       "sha256": "133570b7aa06c3cb63f61cef376ef93fce57228510427b75f6c7a1f67bcef5a0",
       "local_path": "attachments/external-files/4efc974f61fe8bd5-studyCard_06_5fdafd1f4b7fe7d591ccd233d2068b05.jpg",
       "error": null,
-      "cached": false
+      "cached": true
     },
     {
       "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/studyCard_07_a11ca062c6ea080d7695da143f82392b.jpg",
@@ -801,7 +801,7 @@
       "sha256": "3cfae7aca5bbdd4c1dcbe1e86adf420a57ca97d58394e0e191861588eb6a313a",
       "local_path": "attachments/external-files/d67ab15637a4cf79-studyCard_07_a11ca062c6ea080d7695da143f82392b.jpg",
       "error": null,
-      "cached": false
+      "cached": true
     },
     {
       "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/studyCard_08_a9624638a04e276c12c707b51318f179.jpg",
@@ -815,7 +815,7 @@
       "sha256": "4e9246ebe8f52bd8f7e47707b0d95e2c15182684d2a3e410996bfeeb9b4aecc2",
       "local_path": "attachments/external-files/cdf648f137b5c2e1-studyCard_08_a9624638a04e276c12c707b51318f179.jpg",
       "error": null,
-      "cached": false
+      "cached": true
     },
     {
       "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/studyCard_09_d4984bc8e730ad743656285b69c828f3.jpg",
@@ -829,7 +829,7 @@
       "sha256": "888aeb6b5c0fa104d7bd049056aad29940bac6d1def5e0eef09766c030fd45f2",
       "local_path": "attachments/external-files/508b0d76d8d69792-studyCard_09_d4984bc8e730ad743656285b69c828f3.jpg",
       "error": null,
-      "cached": false
+      "cached": true
     },
     {
       "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/studyCard_10_65848564a78e2b24d48fc0efaf743bf5.jpg",
@@ -843,7 +843,7 @@
       "sha256": "a5cadf7e1a35f204c58c160162bec924e1d638a9f7455e191bf3d889418b8062",
       "local_path": "attachments/external-files/af278d0b6d8c2c2d-studyCard_10_65848564a78e2b24d48fc0efaf743bf5.jpg",
       "error": null,
-      "cached": false
+      "cached": true
     },
     {
       "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/studyCard_11_313b383acf8d8790ae5bfa3460bb9e1a.jpg",
@@ -857,7 +857,7 @@
       "sha256": "dfa567b4ae6210e2e978908b8b6348de0d83d5302c886068e993b1cc291568fa",
       "local_path": "attachments/external-files/a3b0d87290a2aa91-studyCard_11_313b383acf8d8790ae5bfa3460bb9e1a.jpg",
       "error": null,
-      "cached": false
+      "cached": true
     },
     {
       "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/studyCard_12_dbc519c1ab2beb1ba7c17a4a0aa7440d.jpg",
@@ -871,7 +871,7 @@
       "sha256": "8733198b482f201a382a677cdf18bd313687f85f1b04488db78f366a93e58b12",
       "local_path": "attachments/external-files/21f7c2c91635de48-studyCard_12_dbc519c1ab2beb1ba7c17a4a0aa7440d.jpg",
       "error": null,
-      "cached": false
+      "cached": true
     },
     {
       "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/tianshen_02_a78ea2ab7ccbe0c652ebb5f1be580710.jpg",
@@ -885,7 +885,7 @@
       "sha256": "ba7efccb1508910567d1fc0d9cc6e9224ccf7d31a22b675e5a2b90aca2ba62d1",
       "local_path": "attachments/external-files/b2d24a070c0386ad-tianshen_02_a78ea2ab7ccbe0c652ebb5f1be580710.jpg",
       "error": null,
-      "cached": false
+      "cached": true
     },
     {
       "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/tianshen_03_b99a3c27911a09ea143cb639accfe8b3.jpg",
@@ -899,7 +899,7 @@
       "sha256": "bfc766c518769b04d89e8f4fb3c483e80b56b1a516ee1714715ed370205b734d",
       "local_path": "attachments/external-files/9bcab6cc0e017c9b-tianshen_03_b99a3c27911a09ea143cb639accfe8b3.jpg",
       "error": null,
-      "cached": false
+      "cached": true
     },
     {
       "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/tianshen_04_c2d6a3feaa07b25e2c97bb99df78230e.jpg",
@@ -913,7 +913,7 @@
       "sha256": "8e308e76b45f48834a99284add49d50159492820c931bd8a669fcdfe24168fb9",
       "local_path": "attachments/external-files/a4da6896e8a757bc-tianshen_04_c2d6a3feaa07b25e2c97bb99df78230e.jpg",
       "error": null,
-      "cached": false
+      "cached": true
     },
     {
       "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/tianshen_05_8c825135f6d4b6c7ae53c2a40e9be24f.jpg",
@@ -927,7 +927,7 @@
       "sha256": "758b76bfb4cfba583b1c08eb81d3ed82b9e1019907843310494d916c4b21a2d7",
       "local_path": "attachments/external-files/5d207db55f7bb136-tianshen_05_8c825135f6d4b6c7ae53c2a40e9be24f.jpg",
       "error": null,
-      "cached": false
+      "cached": true
     },
     {
       "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/tianshen_06_67750249757d801ed0f1746135cc70d8.jpg",
@@ -941,7 +941,7 @@
       "sha256": "a1fede0d10de6eaa93c13302069a4a9660def01c0cdf9d933b78967d4701d22d",
       "local_path": "attachments/external-files/33144d8494a5bec2-tianshen_06_67750249757d801ed0f1746135cc70d8.jpg",
       "error": null,
-      "cached": false
+      "cached": true
     },
     {
       "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/tianshen_07_206831068485338b30566279891f21e6.jpg",
@@ -955,7 +955,7 @@
       "sha256": "a24913f90f7bc3144633108aecd6d627b09bf88d891524552baa457ceb27dcac",
       "local_path": "attachments/external-files/fefebe5b23230914-tianshen_07_206831068485338b30566279891f21e6.jpg",
       "error": null,
-      "cached": false
+      "cached": true
     },
     {
       "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/tianshen_08_75c4825e8401d7f3389cbfb006d1b975.jpg",
@@ -969,7 +969,7 @@
       "sha256": "80f4fa5ee9b910795e23edb454e35136246bd598eeca53aa9749954f9f695c3e",
       "local_path": "attachments/external-files/37fb814fee0f0390-tianshen_08_75c4825e8401d7f3389cbfb006d1b975.jpg",
       "error": null,
-      "cached": false
+      "cached": true
     },
     {
       "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/tianshen_09_2c5cb7e5651f7c2f1d637541b640432b.jpg",
@@ -983,7 +983,7 @@
       "sha256": "e39baa7cd0f4c8d75c296a6b47a2d19af022d735bf0d50a94631e8fe447a31a5",
       "local_path": "attachments/external-files/9ff405441d58b253-tianshen_09_2c5cb7e5651f7c2f1d637541b640432b.jpg",
       "error": null,
-      "cached": false
+      "cached": true
     },
     {
       "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/tianshen_10_e3b892268e1748dbac391e09bc5e6182.jpg",
@@ -997,7 +997,7 @@
       "sha256": "42272edc5937385d61c33747d409d023dfc52685f00077ab13b453467fc5d269",
       "local_path": "attachments/external-files/70007ce96708c768-tianshen_10_e3b892268e1748dbac391e09bc5e6182.jpg",
       "error": null,
-      "cached": false
+      "cached": true
     },
     {
       "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/tianshen_11_df39c0ace1104538f17a1b2749dca9e8.jpg",
@@ -1025,7 +1025,7 @@
       "sha256": "66536fa4b914794d652441230027b2e1df985a1ed34c7c51064892c7aeb5a0b4",
       "local_path": "attachments/external-files/cf447d0929c3fb0e-txwk_02_fe40f9384f5d7fa4b0f4bf8fff246771.jpg",
       "error": null,
-      "cached": false
+      "cached": true
     },
     {
       "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/txwk_03_37d7d3d795bf0b9731a93f46f9dfd0e4.jpg",
@@ -1039,7 +1039,7 @@
       "sha256": "f840ed53d8fc244263ca3bd6ecefe4f73f51b209b93f9aec0bdf4f8cf7882b95",
       "local_path": "attachments/external-files/18d8e5706a895a33-txwk_03_37d7d3d795bf0b9731a93f46f9dfd0e4.jpg",
       "error": null,
-      "cached": false
+      "cached": true
     },
     {
       "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/txwk_04_1a51f35ca72d7263720572cdc90c8bc3.jpg",
@@ -1053,7 +1053,7 @@
       "sha256": "3e938f377fee34cdbb7f769c40ad2bca195ee9348ab2664c478b68c1e45b4c9c",
       "local_path": "attachments/external-files/c1aecab1a669fa6d-txwk_04_1a51f35ca72d7263720572cdc90c8bc3.jpg",
       "error": null,
-      "cached": false
+      "cached": true
     },
     {
       "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/txwk_05_2f3f64dadc282a8d124c713450db99da.jpg",
@@ -1067,7 +1067,7 @@
       "sha256": "d80a535eef652555e3915f9c8f0496f15ab3fda37b65d434d0f4f5933dc2a6a4",
       "local_path": "attachments/external-files/b96845deda39f03f-txwk_05_2f3f64dadc282a8d124c713450db99da.jpg",
       "error": null,
-      "cached": false
+      "cached": true
     },
     {
       "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/txwk_06_acddcd5b6b5d296e93c21cd3cdbbaeca.jpg",
@@ -1081,7 +1081,7 @@
       "sha256": "132ca101f5e218378aacd1e68c791a4432518e5c297a2212299f52bf883ae5fb",
       "local_path": "attachments/external-files/3542369dfd02e91e-txwk_06_acddcd5b6b5d296e93c21cd3cdbbaeca.jpg",
       "error": null,
-      "cached": false
+      "cached": true
     },
     {
       "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/txwk_07_95b7c274e7e60feab397fe2109a756dc.jpg",
@@ -1095,7 +1095,7 @@
       "sha256": "3148b2d86101487c662e2e90fdf6df9ac86ed048cee651c7beff41496cb2a6c8",
       "local_path": "attachments/external-files/2e41761aba52808b-txwk_07_95b7c274e7e60feab397fe2109a756dc.jpg",
       "error": null,
-      "cached": false
+      "cached": true
     },
     {
       "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/txwk_08_3813a334642cac08a5d571edafbaa5b1.jpg",
@@ -1109,7 +1109,7 @@
       "sha256": "924d543fe8cf339502fbe625c6e5a33ecc0ac1a182e3c0e242837fec78140d53",
       "local_path": "attachments/external-files/5105de60274dd00d-txwk_08_3813a334642cac08a5d571edafbaa5b1.jpg",
       "error": null,
-      "cached": false
+      "cached": true
     },
     {
       "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/txwk_09_6f0e73ca7bbb385826f4ace409408db2.jpg",
@@ -1123,7 +1123,7 @@
       "sha256": "a40f48c3ef447af57294781c3bed5944d33e26db9ad9b71bb773370cc03f7c27",
       "local_path": "attachments/external-files/601a49f3761101b5-txwk_09_6f0e73ca7bbb385826f4ace409408db2.jpg",
       "error": null,
-      "cached": false
+      "cached": true
     },
     {
       "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/txwk_10_f7699e8685995f89bc0be78445b28dbd.jpg",
@@ -1137,7 +1137,7 @@
       "sha256": "f76cf0a1d41023b2d63e50a3333d73981f99d58057cc5794656b087e10bb479f",
       "local_path": "attachments/external-files/b5f5de74b0069a44-txwk_10_f7699e8685995f89bc0be78445b28dbd.jpg",
       "error": null,
-      "cached": false
+      "cached": true
     },
     {
       "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/txwk_11_196bd25b2d023a218c733b7c10c82515.jpg",
@@ -1151,7 +1151,7 @@
       "sha256": "c826cf1643cc0a979485c999fca4c445ddcce9ba1a8af02321be7294708f2076",
       "local_path": "attachments/external-files/0bd4976e125d4a12-txwk_11_196bd25b2d023a218c733b7c10c82515.jpg",
       "error": null,
-      "cached": false
+      "cached": true
     },
     {
       "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/txwk_12_c41c4ac96a3f648f85535dba3c9086ea.jpg",
@@ -1165,7 +1165,7 @@
       "sha256": "8b098f5c5a65c69ed7e1f5acf8c46817f612c8ccd52bdae56b5210521a0543e0",
       "local_path": "attachments/external-files/321f764756427568-txwk_12_c41c4ac96a3f648f85535dba3c9086ea.jpg",
       "error": null,
-      "cached": false
+      "cached": true
     },
     {
       "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/txwk_13_148b0b81b32ca4362724cf5770a0ec99.jpg",
@@ -1179,7 +1179,7 @@
       "sha256": "e3f73ef783a9cdab807a1e5c642c69d3bbb28ccfc2e20ffa74a3f5231698f046",
       "local_path": "attachments/external-files/7b9f8a4c509ef2f3-txwk_13_148b0b81b32ca4362724cf5770a0ec99.jpg",
       "error": null,
-      "cached": false
+      "cached": true
     },
     {
       "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/txwk_14_c3e6d8648526d785127e8f69e246f2cf.jpg",
@@ -1193,7 +1193,7 @@
       "sha256": "d91dbb0ef8d4f82d977ea47dcc656b17529741778d0eee5a742c474aa2dade20",
       "local_path": "attachments/external-files/889e94ad0efb1ecf-txwk_14_c3e6d8648526d785127e8f69e246f2cf.jpg",
       "error": null,
-      "cached": false
+      "cached": true
     },
     {
       "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/txwk_15_eb02312bca19375e880f253bd1c26982.jpg",
@@ -1207,7 +1207,7 @@
       "sha256": "982797772f31171b0e60328f4f43835a9364d2289283a82f738569c86fd90fb6",
       "local_path": "attachments/external-files/979857e5fbdf1bbd-txwk_15_eb02312bca19375e880f253bd1c26982.jpg",
       "error": null,
-      "cached": false
+      "cached": true
     },
     {
       "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/txwk_16_9c4e912668dd66a532c016a4a67aa04d.jpg",
@@ -1221,7 +1221,7 @@
       "sha256": "5ea82ceb12d02ed8b1e0a84dd9b544d48d7dff02aa700799a5200764c0f91a81",
       "local_path": "attachments/external-files/c4fa090c93e8db8e-txwk_16_9c4e912668dd66a532c016a4a67aa04d.jpg",
       "error": null,
-      "cached": false
+      "cached": true
     },
     {
       "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/txwk_17_19397c9211e37f17525cd3dd7cea41fe.jpg",
@@ -1235,7 +1235,7 @@
       "sha256": "0831def4c4264b4ca678d5702c8c0b0b99f3949cc5dfbefda9fed721afdc72cd",
       "local_path": "attachments/external-files/20a2bdfdab5b09f9-txwk_17_19397c9211e37f17525cd3dd7cea41fe.jpg",
       "error": null,
-      "cached": false
+      "cached": true
     },
     {
       "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/txwk_18_c3522e3db9d151a086dcb3a9e6de623c.jpg",
@@ -1249,7 +1249,7 @@
       "sha256": "5ada8d3b313bb6af5bd30099fc457c592ec5be91f38f71c2c8b68766e8fd23c5",
       "local_path": "attachments/external-files/618a94c6f8819bc0-txwk_18_c3522e3db9d151a086dcb3a9e6de623c.jpg",
       "error": null,
-      "cached": false
+      "cached": true
     },
     {
       "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/txwkk_112a8c25cc2c8ed29a864af8adc8a69d.jpg",
@@ -1263,7 +1263,7 @@
       "sha256": "da02cfedd6dce803e916ec19287ac43851886f4d31e6d560063f077ebb362df1",
       "local_path": "attachments/external-files/912707b0198e0ebd-txwkk_112a8c25cc2c8ed29a864af8adc8a69d.jpg",
       "error": null,
-      "cached": false
+      "cached": true
     },
     {
       "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/wai_02_b2fde6a0bbbb9c5cc8f15a74834118cd.jpg",
@@ -1277,7 +1277,7 @@
       "sha256": "004b1c26f1a0d1e1efda2ee3928c1f6aeab8aea5e996c180b04c1ef1727bca60",
       "local_path": "attachments/external-files/fabffd2a0ed1c8b0-wai_02_b2fde6a0bbbb9c5cc8f15a74834118cd.jpg",
       "error": null,
-      "cached": false
+      "cached": true
     },
     {
       "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/wai_03_036b187ad60326f1ff5db3eb38cf01a1.jpg",
@@ -1291,7 +1291,7 @@
       "sha256": "79fd9208f7455b45d625aafbc54631aec12a41ed7dd16a7c8bf603948fad9674",
       "local_path": "attachments/external-files/2417383640266f6c-wai_03_036b187ad60326f1ff5db3eb38cf01a1.jpg",
       "error": null,
-      "cached": false
+      "cached": true
     },
     {
       "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/wai_04_2a70fd639f933f6649b8a71db3ad93c8.jpg",
@@ -1305,7 +1305,7 @@
       "sha256": "3627bed671f17e375b9112de7b6db4c0d5d243e9168cd0750d1b025e5cb98c72",
       "local_path": "attachments/external-files/098ee64b14a09310-wai_04_2a70fd639f933f6649b8a71db3ad93c8.jpg",
       "error": null,
-      "cached": false
+      "cached": true
     },
     {
       "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/wai_05_cc30340c507118b142bd89815eefa506.jpg",
@@ -1319,7 +1319,7 @@
       "sha256": "6700cfe8e595277811089c02460c9c8754bcdee781057f44e173a2cee3b90c5b",
       "local_path": "attachments/external-files/7ce49d89277b5c98-wai_05_cc30340c507118b142bd89815eefa506.jpg",
       "error": null,
-      "cached": false
+      "cached": true
     },
     {
       "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/wai_06_2b5991fd54f1cdfda6e43cc549648950.jpg",
@@ -1333,7 +1333,7 @@
       "sha256": "b3a807497c2dfaaef46902c26adde30adc323da5f42cb796bc272fd26abfe9fb",
       "local_path": "attachments/external-files/5d44fa17d0fb4125-wai_06_2b5991fd54f1cdfda6e43cc549648950.jpg",
       "error": null,
-      "cached": false
+      "cached": true
     },
     {
       "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/wai_07_b5b2f9789248787838e0ad195b098052.jpg",
@@ -1347,7 +1347,7 @@
       "sha256": "992f467938da37bd7de546e25219ac5f277bb954050e6cf50f8786fb17a1ed75",
       "local_path": "attachments/external-files/7820302b86de5c3b-wai_07_b5b2f9789248787838e0ad195b098052.jpg",
       "error": null,
-      "cached": false
+      "cached": true
     },
     {
       "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/wai_08_3d645dc987982c3ae72761ca36e251dc.jpg",
@@ -1361,7 +1361,7 @@
       "sha256": "eb5e86faa0775a556dabf9f331c5ba80429e59dbb7f80a0f6e5a8f43692cb15a",
       "local_path": "attachments/external-files/9ddaa0920dd89a80-wai_08_3d645dc987982c3ae72761ca36e251dc.jpg",
       "error": null,
-      "cached": false
+      "cached": true
     },
     {
       "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/wai_09_147511e4d252a65de6cccb8eee1247fe.jpg",
@@ -1375,7 +1375,7 @@
       "sha256": "ae577594b3fba0d02b2694ffce9df74cc65a3cf28d9f7d0fa338b1466f2b444a",
       "local_path": "attachments/external-files/5a001d063cb36284-wai_09_147511e4d252a65de6cccb8eee1247fe.jpg",
       "error": null,
-      "cached": false
+      "cached": true
     },
     {
       "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/wai_10_01026fdee6b42bfc01e92fbd06ce0aac.jpg",
@@ -1389,7 +1389,7 @@
       "sha256": "6933c2df3b08e218e908dbce4cb7a05af9424fa36bdb62f0606da6e6aaba908e",
       "local_path": "attachments/external-files/89ebd80317148c02-wai_10_01026fdee6b42bfc01e92fbd06ce0aac.jpg",
       "error": null,
-      "cached": false
+      "cached": true
     },
     {
       "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/xingmang_04_4ff225b6600cf37cff88f0b43611e336.jpg",
@@ -1403,7 +1403,7 @@
       "sha256": "1ac543ac9fea5c656c9b0ede7c42513a368bec294941702869e9b16d838dd367",
       "local_path": "attachments/external-files/c26d1bb52f8276fc-xingmang_04_4ff225b6600cf37cff88f0b43611e336.jpg",
       "error": null,
-      "cached": false
+      "cached": true
     },
     {
       "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/xingmang_05_4351cd84532bc70d59bac6f0e2c863f2.jpg",
@@ -1417,7 +1417,7 @@
       "sha256": "60d98460c41477bc29dd16ea5dd1b904e928b6903d281506dd609d8082772258",
       "local_path": "attachments/external-files/a1f2f2307b5af6b2-xingmang_05_4351cd84532bc70d59bac6f0e2c863f2.jpg",
       "error": null,
-      "cached": false
+      "cached": true
     },
     {
       "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/xingmang_06_c1d556b79cecdd017b63e946497fc11f.jpg",
@@ -1431,7 +1431,7 @@
       "sha256": "ffb66dfcccdd8eab1a5ba305fc35583f12653feb07d88487f755bd73fce07192",
       "local_path": "attachments/external-files/9a49d6283ac29955-xingmang_06_c1d556b79cecdd017b63e946497fc11f.jpg",
       "error": null,
-      "cached": false
+      "cached": true
     },
     {
       "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/xingmang_07_a44d89d362f43404816fadccb316e338.jpg",
@@ -1445,7 +1445,7 @@
       "sha256": "157c91709875cddb98c23acae010a3eadefb29337ac0bd920740dbc8b3748971",
       "local_path": "attachments/external-files/4bc86dd8ed2de0ae-xingmang_07_a44d89d362f43404816fadccb316e338.jpg",
       "error": null,
-      "cached": false
+      "cached": true
     },
     {
       "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/xingmang_08_2780cf7459b0ae9e4f860314bf69a3b9.jpg",
@@ -1459,7 +1459,7 @@
       "sha256": "7b36392200c3823b75876e0a31ae85399455f6f640021568526c446217b99010",
       "local_path": "attachments/external-files/66620d57d3bf130c-xingmang_08_2780cf7459b0ae9e4f860314bf69a3b9.jpg",
       "error": null,
-      "cached": false
+      "cached": true
     },
     {
       "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/xingmang_10_0759003ed09a593000be68d695188f0f.jpg",
@@ -1473,7 +1473,7 @@
       "sha256": "4e80af1e87a925e69cc97d3265a8d68a0a4aa92fefc0c3f412c2890fc865e168",
       "local_path": "attachments/external-files/8db5c0c1f8b1fdac-xingmang_10_0759003ed09a593000be68d695188f0f.jpg",
       "error": null,
-      "cached": false
+      "cached": true
     },
     {
       "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/xingmang_11_4dfdefc63c0b576502937d6ef37cc176.jpg",
@@ -1487,7 +1487,7 @@
       "sha256": "f50a41ff3bfa1fd7775239c9f084344cbacdf4821987397c92d6067218a04cf3",
       "local_path": "attachments/external-files/a0384756f277821c-xingmang_11_4dfdefc63c0b576502937d6ef37cc176.jpg",
       "error": null,
-      "cached": false
+      "cached": true
     },
     {
       "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/xingmang_12_fd8a88b396a579b816549339b7e6d633.jpg",
@@ -1501,7 +1501,7 @@
       "sha256": "6c5d23b3905e1a2b612c92b9f340b80bc0780f4fbe9da38e333d2ff212d8e4d9",
       "local_path": "attachments/external-files/078c365b6b9a3a99-xingmang_12_fd8a88b396a579b816549339b7e6d633.jpg",
       "error": null,
-      "cached": false
+      "cached": true
     },
     {
       "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/xingmang_13_ed726e9a0ea0b111b09ce9bd37c6eca1.jpg",
@@ -1515,7 +1515,7 @@
       "sha256": "7e7be7c51d4af23a9aaea97ca47867231505757c6091cafcde0d33109823a47a",
       "local_path": "attachments/external-files/ab838442b0173c74-xingmang_13_ed726e9a0ea0b111b09ce9bd37c6eca1.jpg",
       "error": null,
-      "cached": false
+      "cached": true
     },
     {
       "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/xingmang_15_6d8abaf8d79b0c9b90b667cf4ed17e63.jpg",
@@ -1529,7 +1529,7 @@
       "sha256": "f6a6e8847606bbf764c4a99d97c3fead30fb1e54e1c95cdec87be1351fcaf3de",
       "local_path": "attachments/external-files/d202d632486a62dd-xingmang_15_6d8abaf8d79b0c9b90b667cf4ed17e63.jpg",
       "error": null,
-      "cached": false
+      "cached": true
     },
     {
       "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/xingmang_16_97ed208729f35100941f24e478262100.jpg",
@@ -1543,7 +1543,7 @@
       "sha256": "6cbdacc654b1a826f9e16449b89efc5daa2950b658f631fcbf32e00936ab45e7",
       "local_path": "attachments/external-files/4dc903d54f5b0c3f-xingmang_16_97ed208729f35100941f24e478262100.jpg",
       "error": null,
-      "cached": false
+      "cached": true
     },
     {
       "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/xingmang_17_16fc5a531c84a2a143b96177cb86fb0d.jpg",
@@ -1557,7 +1557,7 @@
       "sha256": "e5c1116977c15f6a822bebc15995dd66d5eea4a163e74aacc931b49ca95a153c",
       "local_path": "attachments/external-files/c3fc3ce1a1de2fce-xingmang_17_16fc5a531c84a2a143b96177cb86fb0d.jpg",
       "error": null,
-      "cached": false
+      "cached": true
     },
     {
       "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/xingmang_18_fc44dd5107f477392e8b743faca23003.jpg",
@@ -1571,7 +1571,7 @@
       "sha256": "b92abde5cf4a9921230d8562ed63a595ca1f37b7044c42e7655f2b79db8ce124",
       "local_path": "attachments/external-files/3f34cca764173922-xingmang_18_fc44dd5107f477392e8b743faca23003.jpg",
       "error": null,
-      "cached": false
+      "cached": true
     },
     {
       "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/哔哩哔哩【通用】L卡落地页2020移动端（200G_09_f83cafea23d068610baca7014852a835.jpg",
@@ -2495,7 +2495,7 @@
       "sha256": "0e56dac7b774bcf4a280335820e3e0c90b7b226bbe8549b079308f2bae50b45d",
       "local_path": "attachments/external-files/85faa4f8edbf1324-1008_01_940a343201d526110d4c53031dc9d71e.jpg",
       "error": null,
-      "cached": false
+      "cached": true
     },
     {
       "url": "https://res.mall.10010.cn/mall/scaffold-img/headImage/1008_02_d76ce9e6a89652fc1386de681e063f3a.jpg",
@@ -2509,7 +2509,7 @@
       "sha256": "c55ae9891984957b95d7348e01ac088fe0dec97afd1233826ef249c340236738",
       "local_path": "attachments/external-files/31dd24210367783a-1008_02_d76ce9e6a89652fc1386de681e063f3a.jpg",
       "error": null,
-      "cached": false
+      "cached": true
     },
     {
       "url": "https://res.mall.10010.cn/mall/scaffold-img/headImage/1008_03_2a49d17263beeb2921c963745813e50d.jpg",
@@ -2523,7 +2523,7 @@
       "sha256": "4a27945494b2e37454dd79cfbaa1221c9961fb23dab4fa09d8ea98fe37e9ce2a",
       "local_path": "attachments/external-files/fca7bb15c47a2cb3-1008_03_2a49d17263beeb2921c963745813e50d.jpg",
       "error": null,
-      "cached": false
+      "cached": true
     },
     {
       "url": "https://res.mall.10010.cn/mall/scaffold-img/headImage/20201023【通用】l卡落地页2020移动端_01_ceb755d98ee3cd73133121bb3e253697.jpg",
@@ -2607,7 +2607,7 @@
       "sha256": "5c6102ee3159ae335e5adf67ab41ce53a082ee91e310fabf4372d937c2ee2545",
       "local_path": "attachments/external-files/dbeef9f3e4242ec4-ding_01_51dc902aaf6d403bef5baab025a1e457.jpg",
       "error": null,
-      "cached": false
+      "cached": true
     },
     {
       "url": "https://res.mall.10010.cn/mall/scaffold-img/headImage/ding_02_bd1e2e90f6b58c87948f6cd96b36bcaf.jpg",
@@ -2621,7 +2621,7 @@
       "sha256": "9434344fa3ac5d3de07d5cf88428e10ccd06cfdc01620d11ab94f96d9574e511",
       "local_path": "attachments/external-files/383533ac9fcfc3a5-ding_02_bd1e2e90f6b58c87948f6cd96b36bcaf.jpg",
       "error": null,
-      "cached": false
+      "cached": true
     },
     {
       "url": "https://res.mall.10010.cn/mall/scaffold-img/headImage/ding_03_47e867581c59d319561b61c63c0ced3e.jpg",
@@ -2635,7 +2635,7 @@
       "sha256": "fe26db1ef4f53f124c13f5bd6f442d40c5455ea5531faf6ae62263f0d3815921",
       "local_path": "attachments/external-files/b31600ca1860a609-ding_03_47e867581c59d319561b61c63c0ced3e.jpg",
       "error": null,
-      "cached": false
+      "cached": true
     },
     {
       "url": "https://res.mall.10010.cn/mall/scaffold-img/headImage/studyCard_01_b25853d94b644a4cecdf61bb000841a1.jpg",
@@ -2649,7 +2649,7 @@
       "sha256": "4000e7906723ab16d1b485a55bd26d1fb9854394d4fccaa66ed40ed5b7533ac2",
       "local_path": "attachments/external-files/580921b2942ff6c3-studyCard_01_b25853d94b644a4cecdf61bb000841a1.jpg",
       "error": null,
-      "cached": false
+      "cached": true
     },
     {
       "url": "https://res.mall.10010.cn/mall/scaffold-img/headImage/studyCard_02_25d472c74f32cfa5063e9067f376464f.jpg",
@@ -2663,7 +2663,7 @@
       "sha256": "47f8f15a944233007bbf2709a5a1709c3098b0de6f61e5858d9afe5be174494c",
       "local_path": "attachments/external-files/33fd7adbc02b5c95-studyCard_02_25d472c74f32cfa5063e9067f376464f.jpg",
       "error": null,
-      "cached": false
+      "cached": true
     },
     {
       "url": "https://res.mall.10010.cn/mall/scaffold-img/headImage/tianshen_02_1c592280b2d5d89fa494c752d9ddedb7.jpg",
@@ -2677,7 +2677,7 @@
       "sha256": "863edebff2ffad408deae65f525b3f60f1398e2c4d0bc042b48390df3e994807",
       "local_path": "attachments/external-files/434527ec041d9f6e-tianshen_02_1c592280b2d5d89fa494c752d9ddedb7.jpg",
       "error": null,
-      "cached": false
+      "cached": true
     },
     {
       "url": "https://res.mall.10010.cn/mall/scaffold-img/headImage/tianshen_03_7550a42e1320e911f9ca7cbfbc7a7eaa.jpg",
@@ -2691,7 +2691,7 @@
       "sha256": "7d6e88dbfa7bd00e993e67c91e59762e01873fdcc85997004b33bf77c28282a2",
       "local_path": "attachments/external-files/98109f6e6537255e-tianshen_03_7550a42e1320e911f9ca7cbfbc7a7eaa.jpg",
       "error": null,
-      "cached": false
+      "cached": true
     },
     {
       "url": "https://res.mall.10010.cn/mall/scaffold-img/headImage/tianshen_04_e2c2eadea5b93e795aa7734cf3effa60.jpg",
@@ -2705,7 +2705,7 @@
       "sha256": "4fb36e394f6cceaa05fa9c034a48aa3f66533d15a49a893a77524f7ace6cc8a8",
       "local_path": "attachments/external-files/f3e9b97bf5207806-tianshen_04_e2c2eadea5b93e795aa7734cf3effa60.jpg",
       "error": null,
-      "cached": false
+      "cached": true
     },
     {
       "url": "https://res.mall.10010.cn/mall/scaffold-img/headImage/waicard_01_42d952b941551c4bc138fb2244089bbe.jpg",
@@ -2719,7 +2719,7 @@
       "sha256": "1cd5e1692616405e9c65245ffb6428e69fea81c032f6d019e4a1a5495d896731",
       "local_path": "attachments/external-files/16d27cf087b0fcfa-waicard_01_42d952b941551c4bc138fb2244089bbe.jpg",
       "error": null,
-      "cached": false
+      "cached": true
     },
     {
       "url": "https://res.mall.10010.cn/mall/scaffold-img/headImage/waicard_02_de23fe9d2d580f79ea60b215012ca96c.jpg",
@@ -2733,7 +2733,7 @@
       "sha256": "946120b2b1cb901504698af80f82a47484ee73cc86312e77e2520bd86d20c6cd",
       "local_path": "attachments/external-files/19af1d5664d925f7-waicard_02_de23fe9d2d580f79ea60b215012ca96c.jpg",
       "error": null,
-      "cached": false
+      "cached": true
     },
     {
       "url": "https://res.mall.10010.cn/mall/scaffold-img/headImage/waicard_03_83afd74ec153a06a283a63fb2ef67bdc.jpg",
@@ -2747,7 +2747,7 @@
       "sha256": "df97e2ac75f741749d6c74d8e9c348c271f1c3fc3ba81ef8f1e2bc4a0911897b",
       "local_path": "attachments/external-files/b99de02508f6f256-waicard_03_83afd74ec153a06a283a63fb2ef67bdc.jpg",
       "error": null,
-      "cached": false
+      "cached": true
     },
     {
       "url": "https://res.mall.10010.cn/mall/scaffold-img/headImage/xingmang_01_f2e43d8b89fbc57b410a25eafa4721be.jpg",
@@ -2761,7 +2761,7 @@
       "sha256": "d4b7f9130e0e7e68935f5f4d998961436e0489185b387655edd6c777070329b3",
       "local_path": "attachments/external-files/f8e9b221caef582f-xingmang_01_f2e43d8b89fbc57b410a25eafa4721be.jpg",
       "error": null,
-      "cached": false
+      "cached": true
     },
     {
       "url": "https://res.mall.10010.cn/mall/scaffold-img/headImage/xingmang_02_ac7876044d3fdcaf9592fb39be17143e.jpg",
@@ -2775,7 +2775,7 @@
       "sha256": "eaf8d30438d878c1954d0227cf1d3d15af8f1a014ced31a91f4bfa272759eb05",
       "local_path": "attachments/external-files/fe3686112fd6388b-xingmang_02_ac7876044d3fdcaf9592fb39be17143e.jpg",
       "error": null,
-      "cached": false
+      "cached": true
     },
     {
       "url": "https://res.mall.10010.cn/mall/scaffold-img/headImage/xingmang_03_8a811a3e6c9aea942d6a38cc91951d9e.jpg",
@@ -2789,7 +2789,7 @@
       "sha256": "3cad4158f8392a591d030896d5ddfec3e5ee99ba33aa3186c6fbfb12fb985145",
       "local_path": "attachments/external-files/6c5e2727fe85c8b3-xingmang_03_8a811a3e6c9aea942d6a38cc91951d9e.jpg",
       "error": null,
-      "cached": false
+      "cached": true
     },
     {
       "url": "https://res.mall.10010.cn/mall/scaffold-img/headImage/懂我卡--无语音_01_925a7424fde366ceeea2113a01e49b2e.jpg",
@@ -3139,7 +3139,7 @@
       "sha256": "fbdb0c788da2df014871cac7ed16aedfc14292c56893f84aee60638c087203b0",
       "local_path": "attachments/external-files/6a15f5c48b56d3b1-19_e376728f49c57ddeceba5d3b81568ffb.png",
       "error": null,
-      "cached": false
+      "cached": true
     },
     {
       "url": "https://res.mall.10010.cn/mall/scaffold-img/optionImage/19_noselect_b19759eae92cf938a6d3c4e8ac3789b8.png",
@@ -3153,7 +3153,7 @@
       "sha256": "8eb6f351dbcb9eebfe7332632ca14bf6c23d845120969f17672b953bebc8b66a",
       "local_path": "attachments/external-files/603c9003e67b0a30-19_noselect_b19759eae92cf938a6d3c4e8ac3789b8.png",
       "error": null,
-      "cached": false
+      "cached": true
     },
     {
       "url": "https://res.mall.10010.cn/mall/scaffold-img/optionImage/19_select_4890efa1d452730b787578c268826819.png",
@@ -3167,7 +3167,7 @@
       "sha256": "15d3b184b4f1d898f737a42b8bc387558e52759b5ba726d432f45866ed10eb50",
       "local_path": "attachments/external-files/7ec00cb7128cd2d7-19_select_4890efa1d452730b787578c268826819.png",
       "error": null,
-      "cached": false
+      "cached": true
     },
     {
       "url": "https://res.mall.10010.cn/mall/scaffold-img/optionImage/19card_ab7c86c0614e8290839b616957c34913.png",
@@ -3181,7 +3181,7 @@
       "sha256": "03b0d41afc886dd69a80e51553e8b21f417218d83cbb3aa6e9d7e0aed4178289",
       "local_path": "attachments/external-files/6e571077b823a224-19card_ab7c86c0614e8290839b616957c34913.png",
       "error": null,
-      "cached": false
+      "cached": true
     },
     {
       "url": "https://res.mall.10010.cn/mall/scaffold-img/optionImage/39_noselect_464883ea5e77127e658dc76da809d27e.png",
@@ -3195,7 +3195,7 @@
       "sha256": "6e431f93e6a85b9d4babf6a4f4b222f272a4498d0591a5e8f0c80a70f658c9ba",
       "local_path": "attachments/external-files/bf70e374c024d6fd-39_noselect_464883ea5e77127e658dc76da809d27e.png",
       "error": null,
-      "cached": false
+      "cached": true
     },
     {
       "url": "https://res.mall.10010.cn/mall/scaffold-img/optionImage/39_select_918b25150ed50ecc42d80a6d1451a4e1.png",
@@ -3209,7 +3209,7 @@
       "sha256": "400c00944bec7a92703543968748275af7d977b4a7d57f261ff26dc372ce5023",
       "local_path": "attachments/external-files/6eaf969c04f385ec-39_select_918b25150ed50ecc42d80a6d1451a4e1.png",
       "error": null,
-      "cached": false
+      "cached": true
     },
     {
       "url": "https://res.mall.10010.cn/mall/scaffold-img/optionImage/39plus_9036da3dc6114f8454529ec23dfb6dc6.png",
@@ -3223,7 +3223,7 @@
       "sha256": "d3b90fc308518068f5ea2d0d962cc0419b98f92c3e4df6414f6dc1607744ad4f",
       "local_path": "attachments/external-files/8f6b56eda49369fe-39plus_9036da3dc6114f8454529ec23dfb6dc6.png",
       "error": null,
-      "cached": false
+      "cached": true
     },
     {
       "url": "https://res.mall.10010.cn/mall/scaffold-img/optionImage/59card_1db74f2aeccfb0af372969ec8d2ac31c.png",
@@ -3237,7 +3237,7 @@
       "sha256": "79404560d97bc666014be844372c2c1eafd0cb8503761ddff91863a2dd61199f",
       "local_path": "attachments/external-files/5ca3e953c349dc51-59card_1db74f2aeccfb0af372969ec8d2ac31c.png",
       "error": null,
-      "cached": false
+      "cached": true
     },
     {
       "url": "https://res.mall.10010.cn/mall/scaffold-img/optionImage/dd_7d2834d3adeb6ae7983d11e9976fbb90.png",
@@ -3251,7 +3251,7 @@
       "sha256": "edcc337cc3860b469ab7f74f6b56f441c254ab9ec549e99058773148b639d9a6",
       "local_path": "attachments/external-files/a38a3c458f2ecc24-dd_7d2834d3adeb6ae7983d11e9976fbb90.png",
       "error": null,
-      "cached": false
+      "cached": true
     },
     {
       "url": "https://res.mall.10010.cn/mall/scaffold-img/optionImage/erweima_4718902c593c19bf9a8b44455ca67a76.png",
@@ -3265,7 +3265,7 @@
       "sha256": "9c65fd697ee2e66f70cc73bd2b007d08e47fd1d7aedd551d2108135e28b291ca",
       "local_path": "attachments/external-files/906d25daa98b0b1d-erweima_4718902c593c19bf9a8b44455ca67a76.png",
       "error": null,
-      "cached": false
+      "cached": true
     },
     {
       "url": "https://res.mall.10010.cn/mall/scaffold-img/optionImage/erweima_554d4a5ba28d6fc07d161a87c160c9a1.png",
@@ -3279,7 +3279,7 @@
       "sha256": "9c65fd697ee2e66f70cc73bd2b007d08e47fd1d7aedd551d2108135e28b291ca",
       "local_path": "attachments/external-files/707e55f638422660-erweima_554d4a5ba28d6fc07d161a87c160c9a1.png",
       "error": null,
-      "cached": false
+      "cached": true
     },
     {
       "url": "https://res.mall.10010.cn/mall/scaffold-img/optionImage/erweima_c863134192892e073fe5c550a3f00ee0.png",
@@ -3293,7 +3293,7 @@
       "sha256": "84f50e83ce04cfe078d7b4aeab0baaa7a363c2319e1e59dd9c62f31cd323ed4f",
       "local_path": "attachments/external-files/babcb6268441b0ae-erweima_c863134192892e073fe5c550a3f00ee0.png",
       "error": null,
-      "cached": false
+      "cached": true
     },
     {
       "url": "https://res.mall.10010.cn/mall/scaffold-img/optionImage/share_00b42787f17575e00b8501c51790751a.png",
@@ -3307,7 +3307,7 @@
       "sha256": "25bcd7764b7f21e1ef935231e18a77ae43cbb48e9b4e60f68af23bb21c584af1",
       "local_path": "attachments/external-files/d52ba5235a9d5476-share_00b42787f17575e00b8501c51790751a.png",
       "error": null,
-      "cached": false
+      "cached": true
     },
     {
       "url": "https://res.mall.10010.cn/mall/scaffold-img/optionImage/share_aff6fd8aef185f353a6a173f94cd1ea4.png",
@@ -3321,7 +3321,7 @@
       "sha256": "25bcd7764b7f21e1ef935231e18a77ae43cbb48e9b4e60f68af23bb21c584af1",
       "local_path": "attachments/external-files/b5fbf9f0b10ba45f-share_aff6fd8aef185f353a6a173f94cd1ea4.png",
       "error": null,
-      "cached": false
+      "cached": true
     },
     {
       "url": "https://res.mall.10010.cn/mall/scaffold-img/optionImage/share_efe64aa474ecead840eafc3d5d3dcb38.png",
@@ -3335,7 +3335,7 @@
       "sha256": "e8878fa6ab2d5d826b134d28e79dffa1502ed3751e9241c45a0c922a79bcf1f5",
       "local_path": "attachments/external-files/c9615533eaeb4587-share_efe64aa474ecead840eafc3d5d3dcb38.png",
       "error": null,
-      "cached": false
+      "cached": true
     },
     {
       "url": "https://res.mall.10010.cn/mall/scaffold-img/optionImage/smallBao_74a1c9c8c3bb6a5f8b9be39850141526.png",
@@ -3349,7 +3349,7 @@
       "sha256": "04e361e661a933191e1fa9acba644e8e70e8d20dfb050f42be94c5d130ae1c60",
       "local_path": "attachments/external-files/172fc0ae9a340e44-smallBao_74a1c9c8c3bb6a5f8b9be39850141526.png",
       "error": null,
-      "cached": false
+      "cached": true
     },
     {
       "url": "https://res.mall.10010.cn/mall/scaffold-img/optionImage/studyKa_c27bf81b7f287a2f67f6a20f74c93652.png",
@@ -3363,7 +3363,7 @@
       "sha256": "e229ebc8a63be9417fe7ba58af293d35b607ed687a1d7fe08751ba3d6c5cc169",
       "local_path": "attachments/external-files/c0749ddb5a7fee49-studyKa_c27bf81b7f287a2f67f6a20f74c93652.png",
       "error": null,
-      "cached": false
+      "cached": true
     },
     {
       "url": "https://res.mall.10010.cn/mall/scaffold-img/optionImage/tianshenBtn_bb324c3e958b24db7e9b04ad23244891.png",
@@ -3377,7 +3377,7 @@
       "sha256": "a96544a942b5ef7940e5c734345fa54b0ca7fce3cc8e67d16b9083c943bec18b",
       "local_path": "attachments/external-files/e15292ee45c584b3-tianshenBtn_bb324c3e958b24db7e9b04ad23244891.png",
       "error": null,
-      "cached": false
+      "cached": true
     },
     {
       "url": "https://res.mall.10010.cn/mall/scaffold-img/optionImage/tv_d3edacdc98d3b01ce9080d804f6a55be.png",
@@ -3391,7 +3391,7 @@
       "sha256": "9ece0cb9cbe213a92d0a736b91c7081d31bfaecba4e7abc86d17d755a80e80a3",
       "local_path": "attachments/external-files/05a0ff384213d16d-tv_d3edacdc98d3b01ce9080d804f6a55be.png",
       "error": null,
-      "cached": false
+      "cached": true
     },
     {
       "url": "https://res.mall.10010.cn/mall/scaffold-img/optionImage/二维码_1e3982c471be62e59c35586d01c12ef5.png",

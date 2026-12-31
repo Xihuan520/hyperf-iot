@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-31T17:43:26.551540+00:00",
-  "total_urls": 1387,
-  "candidate_attachments": 1,
+  "generated_at": "2026-12-31T20:42:53.587009+00:00",
+  "total_urls": 1419,
+  "candidate_attachments": 2,
   "links": [
     {
       "url": "\u0010ɩUhP",
@@ -1752,6 +1752,78 @@
       "downloadable": false,
       "sources": [
         "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/Xihuan520/hyperf-iot/releases/505666767",
+      "classification": "mirror-self-api-url",
+      "downloadable": false,
+      "sources": [
+        "release.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/Xihuan520/hyperf-iot/releases/505666767/assets",
+      "classification": "mirror-self-api-url",
+      "downloadable": false,
+      "sources": [
+        "release.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/Xihuan520/hyperf-iot/releases/assets/979397700",
+      "classification": "mirror-self-api-url",
+      "downloadable": false,
+      "sources": [
+        "release.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/Xihuan520/hyperf-iot/releases/assets/979397701",
+      "classification": "mirror-self-api-url",
+      "downloadable": false,
+      "sources": [
+        "release.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/Xihuan520/hyperf-iot/releases/assets/979397703",
+      "classification": "mirror-self-api-url",
+      "downloadable": false,
+      "sources": [
+        "release.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/Xihuan520/hyperf-iot/releases/assets/979397704",
+      "classification": "mirror-self-api-url",
+      "downloadable": false,
+      "sources": [
+        "release.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/Xihuan520/hyperf-iot/releases/assets/979397707",
+      "classification": "mirror-self-api-url",
+      "downloadable": false,
+      "sources": [
+        "release.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/Xihuan520/hyperf-iot/tarball/archive-20270101-014219",
+      "classification": "mirror-self-api-url",
+      "downloadable": false,
+      "sources": [
+        "release.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/Xihuan520/hyperf-iot/zipball/archive-20270101-014219",
+      "classification": "mirror-self-api-url",
+      "downloadable": false,
+      "sources": [
+        "release.json"
       ]
     },
     {
@@ -6433,6 +6505,86 @@
       ]
     },
     {
+      "url": "https://api.github.com/users/Xihuan520",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "release.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/users/Xihuan520/events",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "release.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/users/Xihuan520/followers",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "release.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/users/Xihuan520/following",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "release.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/users/Xihuan520/gists",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "release.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/users/Xihuan520/orgs",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "release.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/users/Xihuan520/received_events",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "release.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/users/Xihuan520/repos",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "release.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/users/Xihuan520/starred",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "release.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/users/Xihuan520/subscriptions",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "release.json"
+      ]
+    },
+    {
       "url": "https://api.github.com/users/bufanyun",
       "classification": "github-reference",
       "downloadable": false,
@@ -7851,6 +8003,14 @@
       ]
     },
     {
+      "url": "https://avatars.githubusercontent.com/u/85993709?v=4",
+      "classification": "external-url",
+      "downloadable": false,
+      "sources": [
+        "release.json"
+      ]
+    },
+    {
       "url": "https://blog.csdn.net/qq_40205116/article/details/100180581",
       "classification": "external-url",
       "downloadable": false,
@@ -8035,6 +8195,71 @@
       ]
     },
     {
+      "url": "https://github.com/Xihuan520",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "release.json"
+      ]
+    },
+    {
+      "url": "https://github.com/Xihuan520/hyperf-iot/releases/download/archive-20270101-014219/RELEASE-NOTES.md",
+      "classification": "mirror-self-url",
+      "downloadable": false,
+      "sources": [
+        "release.json"
+      ]
+    },
+    {
+      "url": "https://github.com/Xihuan520/hyperf-iot/releases/download/archive-20270101-014219/SHA256SUMS.txt",
+      "classification": "mirror-self-url",
+      "downloadable": false,
+      "sources": [
+        "release.json"
+      ]
+    },
+    {
+      "url": "https://github.com/Xihuan520/hyperf-iot/releases/download/archive-20270101-014219/hyperf-iot-all-refs-20270101-014219.bundle",
+      "classification": "mirror-self-url",
+      "downloadable": false,
+      "sources": [
+        "release.json"
+      ]
+    },
+    {
+      "url": "https://github.com/Xihuan520/hyperf-iot/releases/download/archive-20270101-014219/hyperf-iot-mirror-metadata-20270101-014219.tar.gz",
+      "classification": "mirror-self-url",
+      "downloadable": false,
+      "sources": [
+        "release.json"
+      ]
+    },
+    {
+      "url": "https://github.com/Xihuan520/hyperf-iot/releases/download/archive-20270101-014219/hyperf-iot-source-20270101-014219.tar.gz",
+      "classification": "mirror-self-url",
+      "downloadable": false,
+      "sources": [
+        "release.json"
+      ]
+    },
+    {
+      "url": "https://github.com/Xihuan520/hyperf-iot/releases/tag/archive-20270101-014219",
+      "classification": "mirror-self-url",
+      "downloadable": false,
+      "sources": [
+        "VERIFY-RECHECK.json",
+        "release.json"
+      ]
+    },
+    {
+      "url": "https://github.com/Xihuan520/hyperf-iot\\n-",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "release.json"
+      ]
+    },
+    {
       "url": "https://github.com/bufanyun",
       "classification": "github-reference",
       "downloadable": false,
@@ -8149,6 +8374,14 @@
       ]
     },
     {
+      "url": "https://github.com/bufanyun/hyperf-iot\\n-",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "release.json"
+      ]
+    },
+    {
       "url": "https://github.com/carhartl/jquery-cookie",
       "classification": "github-reference",
       "downloadable": false,
@@ -8186,6 +8419,14 @@
       "downloadable": true,
       "sources": [
         "Dockerfile"
+      ]
+    },
+    {
+      "url": "https://github.com/composer/composer/releases/download/$...，并非真实附件。",
+      "classification": "github-attachment",
+      "downloadable": true,
+      "sources": [
+        "VERIFY-RECHECK.json"
       ]
     },
     {
@@ -11196,6 +11437,14 @@
       ]
     },
     {
+      "url": "https://uploads.github.com/repos/Xihuan520/hyperf-iot/releases/505666767/assets",
+      "classification": "external-url",
+      "downloadable": false,
+      "sources": [
+        "release.json"
+      ]
+    },
+    {
       "url": "https://v2.docs.facms.cn",
       "classification": "external-url",
       "downloadable": false,
@@ -11286,6 +11535,14 @@
         "storage/languages/en/validation.php",
         "storage/languages/zh_CN/admin_setting.php",
         "storage/languages/zh_CN/validation.php"
+      ]
+    },
+    {
+      "url": "https://xihuan520.github.io/hyperf-iot/",
+      "classification": "external-url",
+      "downloadable": false,
+      "sources": [
+        "VERIFY-RECHECK.json"
       ]
     },
     {

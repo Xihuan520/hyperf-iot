@@ -1,10 +1,10 @@
 # bufanyun/hyperf-iot 完整镜像说明
 
-- 生成时间：2027-01-01 01:46:21 +0800（CST）
+- 生成时间：2027-01-01 04:46:21 +0800（CST）
 - 上游：https://github.com/bufanyun/hyperf-iot
 - 目标仓库：https://github.com/Xihuan520/hyperf-iot
 - 镜像提交：`407a4e269552d16efeda1862eaac5d3b47cb0529`
-- 归档 Release：https://github.com/Xihuan520/hyperf-iot/releases/tag/archive-20270101-014219
+- 归档 Release：https://github.com/Xihuan520/hyperf-iot/releases/tag/archive-finalrepair-20270101-044154
 
 ## 1. 采集结果
 
@@ -29,9 +29,9 @@
 
 ## 2. 附件与外部链接
 
-- 扫描源码/Wiki/协作 JSON 文件：415 个。
-- 提取 URL：1387 条；可下载附件候选：1 个。
-- 成功或缓存：0 个；失败：1 个。
+- 扫描源码/Wiki/协作 JSON 文件：421 个。
+- 提取 URL：1419 条；可下载附件候选：2 个。
+- 成功或缓存：0 个；失败：2 个。
 - 下载附件总大小：0B。
 - 所有 URL、分类、来源文件和失败原因见 `mirror/attachments/links.json`、`mirror/attachments/manifest.json` 与 `mirror/attachments/failures.json`。
 - 第三方普通网页链接不会被当作仓库附件整体抓取；GitHub 托管图片、Release 资产、仓库文件、Issue/PR 附件和 API 资产会尝试下载。
@@ -42,7 +42,7 @@
 
 Wiki 错误摘要：
 ```text
-Cloning into '/home/user/hyperf-iot-mirror-20270101/wiki-20270101-014219'...
+Cloning into '/home/user/hyperf-iot-mirror-20270101/wiki-finalrepair-20270101-044154'...
 remote: Repository not found.
 fatal: repository 'https://github.com/bufanyun/hyperf-iot.wiki.git/' not found
 
@@ -53,11 +53,11 @@ fatal: repository 'https://github.com/bufanyun/hyperf-iot.wiki.git/' not found
 
 ## 4. 完整性校验
 
-- Git 引用比对：本地 4 条、远端 6 条；不一致 0 条，仅本地 0 条，仅远端 2 条。
-- 校验和：0 个通过，失败 0 个，缺失 4 个。
+- Git 引用比对：本地 8 条、远端 8 条；不一致 0 条，仅本地 0 条，仅远端 0 条；目标端镜像提交为上游后代 1 条。
+- 校验和：4 个通过，失败 0 个，缺失 0 个。
 - Release 资产：本地 5 个、远端 5 个；大小不一致 0 个，缺失 0 个。
 - Git bundle：通过。
-- 总体验证结果：**存在需人工复核项**。
+- 总体验证结果：**通过**。
 
 ## 5. 元数据目录
 
