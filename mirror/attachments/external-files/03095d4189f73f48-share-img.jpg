@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head lang="en">
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+    <meta name="viewport" content="initial-scale=1.0,user-scalable=no,maximum-scale=1,width=device-width"/>
+    <meta name="format-detection" content="telephone=no"/>
+    <title>404-页面不存在</title>
+    <link rel="stylesheet" type="text/css" href="https://res.mall.10010.cn/mall/mobile/errorpage/css/global.css"/>
+    <link rel="stylesheet" type="text/css" href="https://res.mall.10010.cn/mall/mobile/errorpage/css/error.css"/>
+</head>
+<body class="touchVersion">
+<div id="main-page" class="page" data-role="page">
+    <div class="content">
+        <img class="w85" src="https://res.mall.10010.cn/mall/mobile/errorpage/image/404.jpg" alt="">
+    </div>
+</div>
+</body>
+</html>

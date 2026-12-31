@@ -1,0 +1,29 @@
+{
+  "generated_at": "2026-12-31T17:43:26.551484+00:00",
+  "source_files_scanned": 415,
+  "urls_total": 1387,
+  "candidate_attachments": 1,
+  "downloaded_or_cached": 0,
+  "failed": 1,
+  "bytes": 0,
+  "attachments": [
+    {
+      "url": "https://github.com/composer/composer/releases/download/$",
+      "url_sha1_16": "23983ad32f009297",
+      "classification": "github-attachment",
+      "sources": [
+        "Dockerfile"
+      ],
+      "labels": [],
+      "local_path": "files/23983ad32f009297-attachment.bin",
+      "bytes": 0,
+      "sha256": null,
+      "status": 404,
+      "content_type": null,
+      "attempts": 1,
+      "ok": false,
+      "fetched_at": "2026-12-31T17:43:25.903573+00:00",
+      "error": "HTTP 404: Not Found"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+[
+  {
+    "url": "https://github.com/composer/composer/releases/download/$",
+    "status": 404,
+    "error": "HTTP 404: Not Found",
+    "sources": [
+      "Dockerfile"
+    ],
+    "attempts": 1
+  }
+]
