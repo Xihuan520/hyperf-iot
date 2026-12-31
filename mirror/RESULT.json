@@ -10,8 +10,8 @@
   "verify_ok": true,
   "failures": [],
   "warnings": [
-    "push-mirror-branch",
-    "default-merge-commit"
+    "third-party-external-unavailable-after-retry:34 (dead origin and no Wayback snapshot / malformed extracted JS URL; evidence in metadata/attachments)",
+    "github-template-urls-not-real-assets:2 (shell templates such as $VERSION in Dockerfiles)"
   ],
   "stats": {
     "branches": 4,
@@ -39,5 +39,23 @@
     "failed": 2,
     "bytes": 0
   },
-  "status": "complete-with-warnings"
+  "status": "complete-with-external-unavailable",
+  "automation_warnings_before_branch_sync": [
+    "push-mirror-branch",
+    "default-merge-commit"
+  ],
+  "git_metadata_sync": {
+    "completed": true,
+    "method": "new metadata commit based on existing remote master/mirror refs; no force push, no deletion, no history rewrite",
+    "master_at_sync_start": "9e32fb08fe278533010ca509e44f2bba257ccd26",
+    "mirror_archive_at_sync_start": "d39d977006bbcfdc784bc31c6798e1a9c5161aaa",
+    "release_tag": "archive-finalrepair-20270101-044154",
+    "release_url": "https://github.com/Xihuan520/hyperf-iot/releases/tag/archive-finalrepair-20270101-044154"
+  },
+  "known_unavailable": {
+    "third_party_media_still_failed": 34,
+    "github_attachment_template_urls": 2,
+    "note": "These are not Git objects, Releases, or recoverable GitHub asset downloads; original URLs, HTTP errors and retry results are preserved."
+  },
+  "finalized_at": "2026-12-31T20:48:35.190762+00:00"
 }
