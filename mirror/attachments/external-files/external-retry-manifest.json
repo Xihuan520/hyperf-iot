@@ -1,0 +1,2116 @@
+{
+  "generated_at": "2026-12-31T17:48:47Z",
+  "retried": 150,
+  "recovered": 116,
+  "still_failed": 34,
+  "recovered_by": {
+    "direct-encoded": 116
+  },
+  "attachments": [
+    {
+      "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/20201023【通用】l卡落地页2020移动端_14_3d321beae793ee01bec947059fc23463.jpg",
+      "sources": [
+        "storage/view/Home/Spread/product_show/com-bilibili.blade.php"
+      ],
+      "ok": true,
+      "bytes": 15934,
+      "sha256": "ef3a35c4a11cf577e63d014bddd1f63fa1d0b58deeffd6857ce8e01af52fc445",
+      "local_path": "attachments/external-files/c4630d4e7a1b72b0-20201023_通用_l卡落地页2020移动端_14_3d321beae793ee01bec947059fc23463.jpg",
+      "method": "direct-encoded",
+      "error": null,
+      "attempts": 1,
+      "status": 200
+    },
+    {
+      "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/20201023【通用】l卡落地页2020移动端_12_dfd2f891f69c66bd5f1c64174b14dc0d.jpg",
+      "sources": [
+        "storage/view/Home/Spread/product_show/com-bilibili.blade.php"
+      ],
+      "ok": true,
+      "bytes": 24650,
+      "sha256": "bf68cd4fc660ebf8339b671e8f95b023450938d7c29d5a094865b5691c6f13e6",
+      "local_path": "attachments/external-files/6296a1afbb23af3b-20201023_通用_l卡落地页2020移动端_12_dfd2f891f69c66bd5f1c64174b14dc0d.jpg",
+      "method": "direct-encoded",
+      "error": null,
+      "attempts": 1,
+      "status": 200
+    },
+    {
+      "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/20201023【通用】l卡落地页2020移动端_13_bc5a85ce968c5971aeefce641e53b2a7.jpg",
+      "sources": [
+        "storage/view/Home/Spread/product_show/com-bilibili.blade.php"
+      ],
+      "ok": true,
+      "bytes": 28800,
+      "sha256": "10d8beb58e7d8fd62ffc0fa353e3efcc9deef6bb576cbb4cc8d86dcdf86807ac",
+      "local_path": "attachments/external-files/b4395efaeef63e58-20201023_通用_l卡落地页2020移动端_13_bc5a85ce968c5971aeefce641e53b2a7.jpg",
+      "method": "direct-encoded",
+      "error": null,
+      "attempts": 1,
+      "status": 200
+    },
+    {
+      "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/20201023【通用】l卡落地页2020移动端_11_f53a79b794c531f75573c18cf8b1f8c8.jpg",
+      "sources": [
+        "storage/view/Home/Spread/product_show/com-bilibili.blade.php"
+      ],
+      "ok": true,
+      "bytes": 30938,
+      "sha256": "fcb3fdfbf0a7152b97547292c8c4189eefc7600715d6fecddca42f38974442ac",
+      "local_path": "attachments/external-files/cb97db29c130cae8-20201023_通用_l卡落地页2020移动端_11_f53a79b794c531f75573c18cf8b1f8c8.jpg",
+      "method": "direct-encoded",
+      "error": null,
+      "attempts": 1,
+      "status": 200
+    },
+    {
+      "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/20201023【通用】l卡落地页2020移动端_15_7b834db274b83e4448c1e9771faa532b.jpg",
+      "sources": [
+        "storage/view/Home/Spread/product_show/com-bilibili.blade.php"
+      ],
+      "ok": true,
+      "bytes": 23552,
+      "sha256": "06262dd31c3e5853b50a7e7342c73f04e835f2d7440bef34564b7d235766151d",
+      "local_path": "attachments/external-files/93a71d8f52f516f3-20201023_通用_l卡落地页2020移动端_15_7b834db274b83e4448c1e9771faa532b.jpg",
+      "method": "direct-encoded",
+      "error": null,
+      "attempts": 1,
+      "status": 200
+    },
+    {
+      "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/20201023【通用】l卡落地页2020移动端_16_0677975ed7476241aaa10dcff26f24bb.jpg",
+      "sources": [
+        "storage/view/Home/Spread/product_show/com-bilibili.blade.php"
+      ],
+      "ok": true,
+      "bytes": 23286,
+      "sha256": "58c0be962fe3769317d460a78ff2d6ee0bf10ac865adb09816ccd3e11a840dee",
+      "local_path": "attachments/external-files/f2f09bdc92d37c44-20201023_通用_l卡落地页2020移动端_16_0677975ed7476241aaa10dcff26f24bb.jpg",
+      "method": "direct-encoded",
+      "error": null,
+      "attempts": 1,
+      "status": 200
+    },
+    {
+      "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/20201023【通用】l卡落地页2020移动端_17_1c803d60db239ba0ab2a6de151e94e5f.jpg",
+      "sources": [
+        "storage/view/Home/Spread/product_show/com-bilibili.blade.php"
+      ],
+      "ok": true,
+      "bytes": 13118,
+      "sha256": "bedc73f77805f49f0007ca6c559f68789e45191ad4923dfaec50f64a33317020",
+      "local_path": "attachments/external-files/e26a102399bffae3-20201023_通用_l卡落地页2020移动端_17_1c803d60db239ba0ab2a6de151e94e5f.jpg",
+      "method": "direct-encoded",
+      "error": null,
+      "attempts": 1,
+      "status": 200
+    },
+    {
+      "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/20201023【通用】l卡落地页2020移动端_18_efd243b76bb3a4a43d3df0d353ca5295.jpg",
+      "sources": [
+        "storage/view/Home/Spread/product_show/com-bilibili.blade.php"
+      ],
+      "ok": true,
+      "bytes": 31552,
+      "sha256": "8b47aabd95256b433883df6996580ea0a3ac9143af9c472754ef2ee4bbdc2b6c",
+      "local_path": "attachments/external-files/97871129540c605c-20201023_通用_l卡落地页2020移动端_18_efd243b76bb3a4a43d3df0d353ca5295.jpg",
+      "method": "direct-encoded",
+      "error": null,
+      "attempts": 1,
+      "status": 200
+    },
+    {
+      "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/20201023【通用】l卡落地页2020移动端_19_404135c0ba87050c40846e47751b9863.jpg",
+      "sources": [
+        "storage/view/Home/Spread/product_show/com-bilibili.blade.php"
+      ],
+      "ok": true,
+      "bytes": 30512,
+      "sha256": "9830269789544fb1d9381f16a6fa05f25a7d33d7c1f68fe3161adecb9fd40f2b",
+      "local_path": "attachments/external-files/20bd923aa3b2f0d7-20201023_通用_l卡落地页2020移动端_19_404135c0ba87050c40846e47751b9863.jpg",
+      "method": "direct-encoded",
+      "error": null,
+      "attempts": 1,
+      "status": 200
+    },
+    {
+      "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/20201023【通用】l卡落地页2020移动端_20_81e402a5674d56f94f8fad6e1a27540e.jpg",
+      "sources": [
+        "storage/view/Home/Spread/product_show/com-bilibili.blade.php"
+      ],
+      "ok": true,
+      "bytes": 24020,
+      "sha256": "2b699a2d821ce49a233af3a11f1ac6824abd45e2484300968d0fa819f0e81798",
+      "local_path": "attachments/external-files/0c2ae6e8e66cc091-20201023_通用_l卡落地页2020移动端_20_81e402a5674d56f94f8fad6e1a27540e.jpg",
+      "method": "direct-encoded",
+      "error": null,
+      "attempts": 1,
+      "status": 200
+    },
+    {
+      "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/20201023【通用】l卡落地页2020移动端_21_618703496d8b396ee661713b3116b2be.jpg",
+      "sources": [
+        "storage/view/Home/Spread/product_show/com-bilibili.blade.php"
+      ],
+      "ok": true,
+      "bytes": 29584,
+      "sha256": "057fa3b2ce951cc0e78a63990eff488feb4729d6d20dc8081661fa7fe5365ba5",
+      "local_path": "attachments/external-files/01cf3a8d1c7562ba-20201023_通用_l卡落地页2020移动端_21_618703496d8b396ee661713b3116b2be.jpg",
+      "method": "direct-encoded",
+      "error": null,
+      "attempts": 1,
+      "status": 200
+    },
+    {
+      "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/20201023【通用】l卡落地页2020移动端_22_43894f99f35306536fdd9041cc33728c.jpg",
+      "sources": [
+        "storage/view/Home/Spread/product_show/com-bilibili.blade.php"
+      ],
+      "ok": true,
+      "bytes": 19150,
+      "sha256": "4c11dee4f24d246c2f4d3ef4a9381ede03db839a9bb54d71c5461249611fe3ad",
+      "local_path": "attachments/external-files/401c23462464b3e4-20201023_通用_l卡落地页2020移动端_22_43894f99f35306536fdd9041cc33728c.jpg",
+      "method": "direct-encoded",
+      "error": null,
+      "attempts": 1,
+      "status": 200
+    },
+    {
+      "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/20201023【通用】l卡落地页2020移动端_23_2c3eb7979ec09611204ec297b089a9a3.jpg",
+      "sources": [
+        "storage/view/Home/Spread/product_show/com-bilibili.blade.php"
+      ],
+      "ok": true,
+      "bytes": 29450,
+      "sha256": "638d7a5d81ece049725e399c7fda080e35ec69f8ad1afea11bef90546e235d52",
+      "local_path": "attachments/external-files/1f62297f04b28edf-20201023_通用_l卡落地页2020移动端_23_2c3eb7979ec09611204ec297b089a9a3.jpg",
+      "method": "direct-encoded",
+      "error": null,
+      "attempts": 1,
+      "status": 200
+    },
+    {
+      "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/20201023【通用】l卡落地页2020移动端_24_1546d8a252828d8661dc8d60f04cb864.jpg",
+      "sources": [
+        "storage/view/Home/Spread/product_show/com-bilibili.blade.php"
+      ],
+      "ok": true,
+      "bytes": 29386,
+      "sha256": "9a590b1cd2a23aba50f2aa3efb45cc975fca53600d8961e9b7f5ca9da8ee9e47",
+      "local_path": "attachments/external-files/e0bc2a7965079583-20201023_通用_l卡落地页2020移动端_24_1546d8a252828d8661dc8d60f04cb864.jpg",
+      "method": "direct-encoded",
+      "error": null,
+      "attempts": 1,
+      "status": 200
+    },
+    {
+      "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/20201023【通用】l卡落地页2020移动端_25_f76838c8f9406121e34a366b496b704b.jpg",
+      "sources": [
+        "storage/view/Home/Spread/product_show/com-bilibili.blade.php"
+      ],
+      "ok": true,
+      "bytes": 32268,
+      "sha256": "90b02a1462e1b0e270f274f9a4f6cc536c807059b5b20c00ba1c920f68c086ab",
+      "local_path": "attachments/external-files/8ad18b213f51a2e2-20201023_通用_l卡落地页2020移动端_25_f76838c8f9406121e34a366b496b704b.jpg",
+      "method": "direct-encoded",
+      "error": null,
+      "attempts": 1,
+      "status": 200
+    },
+    {
+      "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/20201023【通用】l卡落地页2020移动端_26_0282c973d796c3da359af97be80e5c1b.jpg",
+      "sources": [
+        "storage/view/Home/Spread/product_show/com-bilibili.blade.php"
+      ],
+      "ok": true,
+      "bytes": 28580,
+      "sha256": "1430131c2fd4809d1b6463c4e97e2dbce9771ee57d83857a795ee449c0878b9a",
+      "local_path": "attachments/external-files/ba0cd4fae06dff85-20201023_通用_l卡落地页2020移动端_26_0282c973d796c3da359af97be80e5c1b.jpg",
+      "method": "direct-encoded",
+      "error": null,
+      "attempts": 1,
+      "status": 200
+    },
+    {
+      "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/20201023【通用】l卡落地页2020移动端_27_d25615ce0767b532d3ba54c5251ada4b.jpg",
+      "sources": [
+        "storage/view/Home/Spread/product_show/com-bilibili.blade.php"
+      ],
+      "ok": true,
+      "bytes": 22096,
+      "sha256": "9260700ded7fcda5e15c20ebf12153d70f4a2abda6f7dc15c0b9576e0d12790b",
+      "local_path": "attachments/external-files/503da58f5f327317-20201023_通用_l卡落地页2020移动端_27_d25615ce0767b532d3ba54c5251ada4b.jpg",
+      "method": "direct-encoded",
+      "error": null,
+      "attempts": 1,
+      "status": 200
+    },
+    {
+      "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/20201023【通用】l卡落地页2020移动端_29_3819743f0e98e931a6bdef8557b1aa9f.jpg",
+      "sources": [
+        "storage/view/Home/Spread/product_show/com-bilibili.blade.php"
+      ],
+      "ok": true,
+      "bytes": 18018,
+      "sha256": "570197530283783a016e34068c27962b0fb03b5fb0e5ad3d833b7f39ad99e5c3",
+      "local_path": "attachments/external-files/6da4c5a095c830ae-20201023_通用_l卡落地页2020移动端_29_3819743f0e98e931a6bdef8557b1aa9f.jpg",
+      "method": "direct-encoded",
+      "error": null,
+      "attempts": 1,
+      "status": 200
+    },
+    {
+      "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/20201023【通用】l卡落地页2020移动端_28_6e05c8bd24ed726e1582c735e8a8339e.jpg",
+      "sources": [
+        "storage/view/Home/Spread/product_show/com-bilibili.blade.php"
+      ],
+      "ok": true,
+      "bytes": 23284,
+      "sha256": "5f6f7bd939ebc7989359f8fe59a02ea7ec23249b78444cd1f94ec6f0ebab95e1",
+      "local_path": "attachments/external-files/7a3bc124fec02f8f-20201023_通用_l卡落地页2020移动端_28_6e05c8bd24ed726e1582c735e8a8339e.jpg",
+      "method": "direct-encoded",
+      "error": null,
+      "attempts": 1,
+      "status": 200
+    },
+    {
+      "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/哔哩哔哩【通用】L卡落地页2020移动端（200G_09_f83cafea23d068610baca7014852a835.jpg",
+      "sources": [
+        "storage/view/Home/Spread/product_show/com-bilibili.blade.php"
+      ],
+      "ok": true,
+      "bytes": 19410,
+      "sha256": "ffdbd4781eba2889a379a928c408bea1da25f0d5c180ae974a230e9e57896aa3",
+      "local_path": "attachments/external-files/d65b157420e6f9df-哔哩哔哩_通用_L卡落地页2020移动端_200G_09_f83cafea23d068610baca7014852a835.jpg",
+      "method": "direct-encoded",
+      "error": null,
+      "attempts": 1,
+      "status": 200
+    },
+    {
+      "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/哔哩哔哩【通用】L卡落地页2020移动端（200G_10_bd536e3df22c38232c2a76730a9706c2.jpg",
+      "sources": [
+        "storage/view/Home/Spread/product_show/com-bilibili.blade.php"
+      ],
+      "ok": true,
+      "bytes": 17690,
+      "sha256": "5797bfb69422b8214f014906feebb9d71a33a37e6282e7887089778bd1b62038",
+      "local_path": "attachments/external-files/010f9e8274460ca9-哔哩哔哩_通用_L卡落地页2020移动端_200G_10_bd536e3df22c38232c2a76730a9706c2.jpg",
+      "method": "direct-encoded",
+      "error": null,
+      "attempts": 1,
+      "status": 200
+    },
+    {
+      "url": "http://bufanyun.cn-bj.ufileos.com/uploads_ml/20201229_7d2d1569d799e5ceed6b6d9018f50aca.jpg",
+      "sources": [
+        "storage/view/Home/Spread/pool.blade.php"
+      ],
+      "ok": false,
+      "bytes": 0,
+      "sha256": null,
+      "local_path": null,
+      "method": null,
+      "error": "HTTP 404; wayback failed: HTTPError",
+      "attempts": 1,
+      "status": 404
+    },
+    {
+      "url": "http://bufanyun.cn-bj.ufileos.com/uploads_ml/20201227_28d5e1ac9ea55261327c96b0c875ad4c.png",
+      "sources": [
+        "storage/view/Home/Spread/product_show/com-bilibili.blade.php",
+        "storage/view/Home/Spread/product_show/com-fuxiang.blade.php"
+      ],
+      "ok": false,
+      "bytes": 0,
+      "sha256": null,
+      "local_path": null,
+      "method": null,
+      "error": "HTTP 404; wayback failed: HTTPError",
+      "attempts": 1,
+      "status": 404
+    },
+    {
+      "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/哔哩哔哩【通用】L卡落地页2020移动端（200G_11_c4bbca31813c7166aba98a4538828651.jpg",
+      "sources": [
+        "storage/view/Home/Spread/product_show/com-bilibili.blade.php"
+      ],
+      "ok": true,
+      "bytes": 18072,
+      "sha256": "2a270ac08d1c98310f8cbeac2856a6a2e64b1722ead557ab9a37bb06e87c566b",
+      "local_path": "attachments/external-files/5cb41c680ff64c1a-哔哩哔哩_通用_L卡落地页2020移动端_200G_11_c4bbca31813c7166aba98a4538828651.jpg",
+      "method": "direct-encoded",
+      "error": null,
+      "attempts": 1,
+      "status": 200
+    },
+    {
+      "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/哔哩哔哩【通用】L卡落地页2020移动端（200G_12_8b9b185530f1b9ad03c2af46097196d1.jpg",
+      "sources": [
+        "storage/view/Home/Spread/product_show/com-bilibili.blade.php"
+      ],
+      "ok": true,
+      "bytes": 15978,
+      "sha256": "e2386ced0e8841a4a57e93090a91a8f84bc9f08a443c9b1f230d8aa765f065ce",
+      "local_path": "attachments/external-files/fdfcdbaa99fe20a2-哔哩哔哩_通用_L卡落地页2020移动端_200G_12_8b9b185530f1b9ad03c2af46097196d1.jpg",
+      "method": "direct-encoded",
+      "error": null,
+      "attempts": 1,
+      "status": 200
+    },
+    {
+      "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/哔哩哔哩【通用】L卡落地页2020移动端（200G_16_e00dc7629d30c964dfe46f9cc232e9e4.jpg",
+      "sources": [
+        "storage/view/Home/Spread/product_show/com-bilibili.blade.php"
+      ],
+      "ok": true,
+      "bytes": 11044,
+      "sha256": "0f504e9a9d311af6f041d7c158daa289578280fcfced3f7042a180a132e606db",
+      "local_path": "attachments/external-files/c463c0342924101b-哔哩哔哩_通用_L卡落地页2020移动端_200G_16_e00dc7629d30c964dfe46f9cc232e9e4.jpg",
+      "method": "direct-encoded",
+      "error": null,
+      "attempts": 1,
+      "status": 200
+    },
+    {
+      "url": "http://bufanyun.cn-bj.ufileos.com/uploads_ml/20201229_95ebb36665abc51c847701b6f3bd1c13.jpg",
+      "sources": [
+        "storage/view/Home/Spread/pool.blade.php"
+      ],
+      "ok": false,
+      "bytes": 0,
+      "sha256": null,
+      "local_path": null,
+      "method": null,
+      "error": "HTTP 404; wayback failed: RemoteDisconnected",
+      "attempts": 1,
+      "status": 404
+    },
+    {
+      "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/哔哩哔哩【通用】L卡落地页2020移动端（200G_15_58f040c2b8c00ff48bb661163a3ff3ad.jpg",
+      "sources": [
+        "storage/view/Home/Spread/product_show/com-bilibili.blade.php"
+      ],
+      "ok": true,
+      "bytes": 18310,
+      "sha256": "6142248f650dbb2abe552eac56bbd703f45e3f81c7becf34d71ef488399172e0",
+      "local_path": "attachments/external-files/44a5e6efaf3f9205-哔哩哔哩_通用_L卡落地页2020移动端_200G_15_58f040c2b8c00ff48bb661163a3ff3ad.jpg",
+      "method": "direct-encoded",
+      "error": null,
+      "attempts": 1,
+      "status": 200
+    },
+    {
+      "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/哔哩哔哩【通用】L卡落地页2020移动端（200G_17_77274ece627aa57ea0be21574f5748b9.jpg",
+      "sources": [
+        "storage/view/Home/Spread/product_show/com-bilibili.blade.php"
+      ],
+      "ok": true,
+      "bytes": 11908,
+      "sha256": "0b0c9bd0a05078fbd8419379e42caea9a77cb9fe22dd8294aa483719bab5964b",
+      "local_path": "attachments/external-files/ffba308d7ebe12af-哔哩哔哩_通用_L卡落地页2020移动端_200G_17_77274ece627aa57ea0be21574f5748b9.jpg",
+      "method": "direct-encoded",
+      "error": null,
+      "attempts": 1,
+      "status": 200
+    },
+    {
+      "url": "[a+\"//cnzz.mmstat.com/9.gif?abc=1\"]",
+      "sources": [
+        "public/static/home/spread/product_show/xingka-qh/core.php"
+      ],
+      "ok": false,
+      "bytes": 0,
+      "sha256": null,
+      "local_path": null,
+      "method": null,
+      "error": "ValueError: unknown url type: '%5Ba%2B%22//cnzz.mmstat.com/9.gif?abc=1%22%5D'",
+      "attempts": 2,
+      "status": null
+    },
+    {
+      "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/哔哩哔哩【通用】L卡落地页2020移动端（200G_18_23a40371f8117c02755bd6ea3bdb07da.jpg",
+      "sources": [
+        "storage/view/Home/Spread/product_show/com-bilibili.blade.php"
+      ],
+      "ok": true,
+      "bytes": 7580,
+      "sha256": "52852ee2800f06fc60cebfc0173003186fae8b810a850547a5bacb5e2d3e1a34",
+      "local_path": "attachments/external-files/1fdb17f3104e7c29-哔哩哔哩_通用_L卡落地页2020移动端_200G_18_23a40371f8117c02755bd6ea3bdb07da.jpg",
+      "method": "direct-encoded",
+      "error": null,
+      "attempts": 1,
+      "status": 200
+    },
+    {
+      "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/哔哩哔哩【通用】L卡落地页2020移动端（200G_20_20b48ccaeeb16745878590d6b0a98527.jpg",
+      "sources": [
+        "storage/view/Home/Spread/product_show/com-bilibili.blade.php"
+      ],
+      "ok": true,
+      "bytes": 8872,
+      "sha256": "f16c3a2289fa63eb7b6d7ccff6a25f0363730eb42e9c50cbbdebcb9b0ad3d247",
+      "local_path": "attachments/external-files/29c056b08a2207b5-哔哩哔哩_通用_L卡落地页2020移动端_200G_20_20b48ccaeeb16745878590d6b0a98527.jpg",
+      "method": "direct-encoded",
+      "error": null,
+      "attempts": 1,
+      "status": 200
+    },
+    {
+      "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/哔哩哔哩【通用】L卡落地页2020移动端（200G_19_8707477af8642f0da35235cf40699b63.jpg",
+      "sources": [
+        "storage/view/Home/Spread/product_show/com-bilibili.blade.php"
+      ],
+      "ok": true,
+      "bytes": 13876,
+      "sha256": "54ddc38f234cc3253601efe27d4ec9f88ed00ce90efa264abb5c7d46f7ca7f7b",
+      "local_path": "attachments/external-files/7a8899b8ea1f4b32-哔哩哔哩_通用_L卡落地页2020移动端_200G_19_8707477af8642f0da35235cf40699b63.jpg",
+      "method": "direct-encoded",
+      "error": null,
+      "attempts": 1,
+      "status": 200
+    },
+    {
+      "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/哔哩哔哩【通用】L卡落地页2020移动端（200G_23_9f8d96700126c1a470771c09361f08f0.jpg",
+      "sources": [
+        "storage/view/Home/Spread/product_show/com-bilibili.blade.php"
+      ],
+      "ok": true,
+      "bytes": 12766,
+      "sha256": "ea2df8421517cf0daa4ca7c42f6fc5fe149774a758c9c1f8a770ee30b8ddcd1a",
+      "local_path": "attachments/external-files/a578236d5747ad8b-哔哩哔哩_通用_L卡落地页2020移动端_200G_23_9f8d96700126c1a470771c09361f08f0.jpg",
+      "method": "direct-encoded",
+      "error": null,
+      "attempts": 1,
+      "status": 200
+    },
+    {
+      "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/哔哩哔哩【通用】L卡落地页2020移动端（200G_22_88ca9b5d1c1054153dfc82cd7f228130.jpg",
+      "sources": [
+        "storage/view/Home/Spread/product_show/com-bilibili.blade.php"
+      ],
+      "ok": true,
+      "bytes": 18292,
+      "sha256": "b544a36857a37f2b4e7b93853d377b7dbd1f20f1cdccc1bc149e14f8e9bab97d",
+      "local_path": "attachments/external-files/3df00641952d7883-哔哩哔哩_通用_L卡落地页2020移动端_200G_22_88ca9b5d1c1054153dfc82cd7f228130.jpg",
+      "method": "direct-encoded",
+      "error": null,
+      "attempts": 1,
+      "status": 200
+    },
+    {
+      "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/哔哩哔哩【通用】L卡落地页2020移动端（200G_21_c3273b3fe2aeca82c725b3cca43fdcbc.jpg",
+      "sources": [
+        "storage/view/Home/Spread/product_show/com-bilibili.blade.php"
+      ],
+      "ok": true,
+      "bytes": 18202,
+      "sha256": "833c3faa89b66bae06490b3b49dc2db26d90fc71f994672412f3a9a8540feb65",
+      "local_path": "attachments/external-files/cc4d4603d976035a-哔哩哔哩_通用_L卡落地页2020移动端_200G_21_c3273b3fe2aeca82c725b3cca43fdcbc.jpg",
+      "method": "direct-encoded",
+      "error": null,
+      "attempts": 1,
+      "status": 200
+    },
+    {
+      "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/哔哩哔哩【通用】L卡落地页2020移动端（200G_25_f45cefec428b239c1259e749151161a0.jpg",
+      "sources": [
+        "storage/view/Home/Spread/product_show/com-bilibili.blade.php"
+      ],
+      "ok": true,
+      "bytes": 16630,
+      "sha256": "920231a9716d4683a032abd302ef24fd678c79af2443ddeb03ee3f2997095a80",
+      "local_path": "attachments/external-files/1a44a524a98d7998-哔哩哔哩_通用_L卡落地页2020移动端_200G_25_f45cefec428b239c1259e749151161a0.jpg",
+      "method": "direct-encoded",
+      "error": null,
+      "attempts": 1,
+      "status": 200
+    },
+    {
+      "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/哔哩哔哩【通用】L卡落地页2020移动端（200G_24_6cb2accde97dedfe85f13c8418c3e443.jpg",
+      "sources": [
+        "storage/view/Home/Spread/product_show/com-bilibili.blade.php"
+      ],
+      "ok": true,
+      "bytes": 14662,
+      "sha256": "d8b47e162dfe51130a60bd64d72e9eb6a66c627b15580775046e99d81e602b4b",
+      "local_path": "attachments/external-files/751e6138f17800fc-哔哩哔哩_通用_L卡落地页2020移动端_200G_24_6cb2accde97dedfe85f13c8418c3e443.jpg",
+      "method": "direct-encoded",
+      "error": null,
+      "attempts": 1,
+      "status": 200
+    },
+    {
+      "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/哔哩哔哩【通用】L卡落地页2020移动端（200G_26_e2dfc7cec4299c2a8b202e6e33836c9e.jpg",
+      "sources": [
+        "storage/view/Home/Spread/product_show/com-bilibili.blade.php"
+      ],
+      "ok": true,
+      "bytes": 25286,
+      "sha256": "c86e515744028c7caec48881edf3fc86c0bd646b0a6796cf4a9b2c28ff2cee4f",
+      "local_path": "attachments/external-files/e290bd55b7746d4b-哔哩哔哩_通用_L卡落地页2020移动端_200G_26_e2dfc7cec4299c2a8b202e6e33836c9e.jpg",
+      "method": "direct-encoded",
+      "error": null,
+      "attempts": 1,
+      "status": 200
+    },
+    {
+      "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/哔哩哔哩卡（月租宝）_02_66574b55b45aa9b0b52167aa6efedd9d.jpg",
+      "sources": [
+        "storage/view/Home/Spread/product_show/com-bilibili.blade.php"
+      ],
+      "ok": true,
+      "bytes": 21034,
+      "sha256": "60d69c4d41d80d9851091c0131ab82ab60ff3e650ba48bcc8475ba2ee9b8aa21",
+      "local_path": "attachments/external-files/569a265cba2894a8-哔哩哔哩卡_月租宝__02_66574b55b45aa9b0b52167aa6efedd9d.jpg",
+      "method": "direct-encoded",
+      "error": null,
+      "attempts": 1,
+      "status": 200
+    },
+    {
+      "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/哔哩哔哩卡（月租宝）_04_a3a3da3db57e1c2a37e444e1fba0e6c9.jpg",
+      "sources": [
+        "storage/view/Home/Spread/product_show/com-bilibili.blade.php"
+      ],
+      "ok": true,
+      "bytes": 14424,
+      "sha256": "8829e9fe234f9c67ef16f7a698f6b6a70c61a1a7577f3d7cab80c4d990421765",
+      "local_path": "attachments/external-files/59ee670dab0abb9d-哔哩哔哩卡_月租宝__04_a3a3da3db57e1c2a37e444e1fba0e6c9.jpg",
+      "method": "direct-encoded",
+      "error": null,
+      "attempts": 1,
+      "status": 200
+    },
+    {
+      "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/哔哩哔哩卡（月租宝）_06_91a51834c63b9fffea7461263b7cbecd.jpg",
+      "sources": [
+        "storage/view/Home/Spread/product_show/com-bilibili.blade.php"
+      ],
+      "ok": true,
+      "bytes": 13530,
+      "sha256": "22b778ab7b335783f9c4e7c00826f501743ca4066bdfd6d4855d08aa3a9015dd",
+      "local_path": "attachments/external-files/0901ae4e6246f3a3-哔哩哔哩卡_月租宝__06_91a51834c63b9fffea7461263b7cbecd.jpg",
+      "method": "direct-encoded",
+      "error": null,
+      "attempts": 1,
+      "status": 200
+    },
+    {
+      "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/哔哩哔哩卡（月租宝）_05_dd9caf5920d863d078fc686c423fc24e.jpg",
+      "sources": [
+        "storage/view/Home/Spread/product_show/com-bilibili.blade.php"
+      ],
+      "ok": true,
+      "bytes": 22816,
+      "sha256": "3e8a08e299bb1fd6f4a7b828ab731814cc797faae26e56787358e5c166f7597f",
+      "local_path": "attachments/external-files/e1e3621726c38559-哔哩哔哩卡_月租宝__05_dd9caf5920d863d078fc686c423fc24e.jpg",
+      "method": "direct-encoded",
+      "error": null,
+      "attempts": 1,
+      "status": 200
+    },
+    {
+      "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/懂我卡--无语音_06_d4913430e37f066d0a2c95987fa21944.jpg",
+      "sources": [
+        "storage/view/Home/Spread/product_show/com-dongwo.blade.php"
+      ],
+      "ok": true,
+      "bytes": 13914,
+      "sha256": "4d4b00427958caccf24e7cb571b35ebd9754ed87e8c26b5a4f3c306ab4d0890f",
+      "local_path": "attachments/external-files/adf7d7fa1a98075b-懂我卡--无语音_06_d4913430e37f066d0a2c95987fa21944.jpg",
+      "method": "direct-encoded",
+      "error": null,
+      "attempts": 1,
+      "status": 200
+    },
+    {
+      "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/懂我卡--无语音_07_ab63baec364fec6d0394b0fce1645a56.jpg",
+      "sources": [
+        "storage/view/Home/Spread/product_show/com-dongwo.blade.php"
+      ],
+      "ok": true,
+      "bytes": 5828,
+      "sha256": "e7cbbd28f267466361388c10d1c24007d6a860eb3855f262d7b81f3ef4c2f3f7",
+      "local_path": "attachments/external-files/f3f2d4982aba7df5-懂我卡--无语音_07_ab63baec364fec6d0394b0fce1645a56.jpg",
+      "method": "direct-encoded",
+      "error": null,
+      "attempts": 1,
+      "status": 200
+    },
+    {
+      "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/懂我卡--无语音_08_feb09524cfaf8914cfd2ffa2af24f650.jpg",
+      "sources": [
+        "storage/view/Home/Spread/product_show/com-dongwo.blade.php"
+      ],
+      "ok": true,
+      "bytes": 10924,
+      "sha256": "c49b60f5e2fb0a0b4dd837a66b403849c30191c0e3d535183925ccffbda60bc2",
+      "local_path": "attachments/external-files/f48f5bf1e577d633-懂我卡--无语音_08_feb09524cfaf8914cfd2ffa2af24f650.jpg",
+      "method": "direct-encoded",
+      "error": null,
+      "attempts": 1,
+      "status": 200
+    },
+    {
+      "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/懂我卡--无语音_09_5e207b6e02ebc7c1c135229f2ccccb3d.jpg",
+      "sources": [
+        "storage/view/Home/Spread/product_show/com-dongwo.blade.php"
+      ],
+      "ok": true,
+      "bytes": 6912,
+      "sha256": "c0d5eafc2adb87d1cd8a60119c7e59c4178313ea8ab92652c972e17600a67837",
+      "local_path": "attachments/external-files/a70d07386724f9f1-懂我卡--无语音_09_5e207b6e02ebc7c1c135229f2ccccb3d.jpg",
+      "method": "direct-encoded",
+      "error": null,
+      "attempts": 1,
+      "status": 200
+    },
+    {
+      "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/懂我卡--无语音_10_caf8bc3e07c1f282322b90bb07ef2551.jpg",
+      "sources": [
+        "storage/view/Home/Spread/product_show/com-dongwo.blade.php"
+      ],
+      "ok": true,
+      "bytes": 16268,
+      "sha256": "038497f668e51ffc75d4bb045934245acd2d9a6dabeb7d82ea9763cb0527ad55",
+      "local_path": "attachments/external-files/f7e757b5b26aeac6-懂我卡--无语音_10_caf8bc3e07c1f282322b90bb07ef2551.jpg",
+      "method": "direct-encoded",
+      "error": null,
+      "attempts": 1,
+      "status": 200
+    },
+    {
+      "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/懂我卡--无语音_12_d1a5fead4ec7e9cab9a8e7504ee613a2.jpg",
+      "sources": [
+        "storage/view/Home/Spread/product_show/com-dongwo.blade.php"
+      ],
+      "ok": true,
+      "bytes": 19448,
+      "sha256": "3d78097e9fa0460146c74579eeccf36f7b3ddd16a54ea0dcedf4701370add47d",
+      "local_path": "attachments/external-files/d5d0fd4e1e326b29-懂我卡--无语音_12_d1a5fead4ec7e9cab9a8e7504ee613a2.jpg",
+      "method": "direct-encoded",
+      "error": null,
+      "attempts": 1,
+      "status": 200
+    },
+    {
+      "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/懂我卡--无语音_11_3a5be98bf848d8818b10c61b60cf2091.jpg",
+      "sources": [
+        "storage/view/Home/Spread/product_show/com-dongwo.blade.php"
+      ],
+      "ok": true,
+      "bytes": 16798,
+      "sha256": "7fef0c31d70f65c5e8978665bc7b5839ec39a51be62fc6f81bc9cfb93b281348",
+      "local_path": "attachments/external-files/2205bee96e2e425d-懂我卡--无语音_11_3a5be98bf848d8818b10c61b60cf2091.jpg",
+      "method": "direct-encoded",
+      "error": null,
+      "attempts": 1,
+      "status": 200
+    },
+    {
+      "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/米粉卡和米粉卡Pro1029_02_2007e0d6baa2df40495cee26876fecf2.jpg",
+      "sources": [
+        "storage/view/Home/Spread/product_show/com-mifen.blade.php"
+      ],
+      "ok": true,
+      "bytes": 17116,
+      "sha256": "9a380c340e8f5f813b9b50052cd8fb32c42ca63f1c9f6df668a6db4b18640873",
+      "local_path": "attachments/external-files/9448aad73040ec68-米粉卡和米粉卡Pro1029_02_2007e0d6baa2df40495cee26876fecf2.jpg",
+      "method": "direct-encoded",
+      "error": null,
+      "attempts": 1,
+      "status": 200
+    },
+    {
+      "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/albk_07_c19d49653e904eac54e544027425cc49.jpg",
+      "sources": [
+        "storage/view/Home/Spread/product_show/com-baoka.blade.php"
+      ],
+      "ok": false,
+      "bytes": 0,
+      "sha256": null,
+      "local_path": null,
+      "method": null,
+      "error": "HTTP 404; wayback failed: HTTPError",
+      "attempts": 1,
+      "status": 404
+    },
+    {
+      "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/tianshen_11_df39c0ace1104538f17a1b2749dca9e8.jpg",
+      "sources": [
+        "storage/view/Home/Spread/product_show/com-tianshen.blade.php"
+      ],
+      "ok": false,
+      "bytes": 0,
+      "sha256": null,
+      "local_path": null,
+      "method": null,
+      "error": "HTTP 404; wayback failed: HTTPError",
+      "attempts": 1,
+      "status": 404
+    },
+    {
+      "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/米粉卡和米粉卡Pro1029_06_c72d3df652dd2675c9aa65367ab9c085.jpg",
+      "sources": [
+        "storage/view/Home/Spread/product_show/com-mifen.blade.php"
+      ],
+      "ok": false,
+      "bytes": 0,
+      "sha256": null,
+      "local_path": null,
+      "method": null,
+      "error": "HTTP 404; wayback failed: HTTPError",
+      "attempts": 1,
+      "status": 404
+    },
+    {
+      "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/米粉卡和米粉卡Pro1029_04_28ef8b7c4d4cf00a29fae5409317085d.jpg",
+      "sources": [
+        "storage/view/Home/Spread/product_show/com-mifen.blade.php"
+      ],
+      "ok": false,
+      "bytes": 0,
+      "sha256": null,
+      "local_path": null,
+      "method": null,
+      "error": "HTTP 404; wayback failed: HTTPError",
+      "attempts": 1,
+      "status": 404
+    },
+    {
+      "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/米粉卡和米粉卡Pro1029_05_53423683b1ba35c1bc0c91cd69416686.jpg",
+      "sources": [
+        "storage/view/Home/Spread/product_show/com-mifen.blade.php"
+      ],
+      "ok": false,
+      "bytes": 0,
+      "sha256": null,
+      "local_path": null,
+      "method": null,
+      "error": "HTTP 404; wayback failed: HTTPError",
+      "attempts": 1,
+      "status": 404
+    },
+    {
+      "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/米粉卡和米粉卡Pro1029_07_79167cdebb1d18df5f055439433245dc.jpg",
+      "sources": [
+        "storage/view/Home/Spread/product_show/com-mifen.blade.php"
+      ],
+      "ok": false,
+      "bytes": 0,
+      "sha256": null,
+      "local_path": null,
+      "method": null,
+      "error": "HTTP 404; wayback failed: HTTPError",
+      "attempts": 1,
+      "status": 404
+    },
+    {
+      "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/米粉卡和米粉卡Pro1029_08_97c184de91bf371c53e3988c9329ea3c.jpg",
+      "sources": [
+        "storage/view/Home/Spread/product_show/com-mifen.blade.php"
+      ],
+      "ok": false,
+      "bytes": 0,
+      "sha256": null,
+      "local_path": null,
+      "method": null,
+      "error": "HTTP 404; wayback failed: HTTPError",
+      "attempts": 1,
+      "status": 404
+    },
+    {
+      "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/米粉卡和米粉卡Pro1029_09_2caa96eda8002261ec1b11b663d456f1.jpg",
+      "sources": [
+        "storage/view/Home/Spread/product_show/com-mifen.blade.php"
+      ],
+      "ok": false,
+      "bytes": 0,
+      "sha256": null,
+      "local_path": null,
+      "method": null,
+      "error": "HTTP 404; wayback failed: HTTPError",
+      "attempts": 1,
+      "status": 404
+    },
+    {
+      "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/米粉卡和米粉卡Pro1029_10_f91b414f0a941e908cd9c8c553053b72.jpg",
+      "sources": [
+        "storage/view/Home/Spread/product_show/com-mifen.blade.php"
+      ],
+      "ok": false,
+      "bytes": 0,
+      "sha256": null,
+      "local_path": null,
+      "method": null,
+      "error": "HTTP 404; wayback failed: HTTPError",
+      "attempts": 1,
+      "status": 404
+    },
+    {
+      "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/米粉卡和米粉卡Pro1029_14_459caddae2f356d84ed290b9202d9393.jpg",
+      "sources": [
+        "storage/view/Home/Spread/product_show/com-mifen.blade.php"
+      ],
+      "ok": true,
+      "bytes": 19210,
+      "sha256": "79c2fd103a075ff38112afc5e24a9bbfe9d4344e7c395c46b993311545e12355",
+      "local_path": "attachments/external-files/6fa365244844c007-米粉卡和米粉卡Pro1029_14_459caddae2f356d84ed290b9202d9393.jpg",
+      "method": "direct-encoded",
+      "error": null,
+      "attempts": 1,
+      "status": 200
+    },
+    {
+      "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/米粉卡和米粉卡Pro1029_12_6542f25ec5d93867f64b0e77e15ad893.jpg",
+      "sources": [
+        "storage/view/Home/Spread/product_show/com-mifen.blade.php"
+      ],
+      "ok": true,
+      "bytes": 20996,
+      "sha256": "f128afc445726f2ef41b793d6f8c1d6f445ccf73c23d438bf96a6b47e1130323",
+      "local_path": "attachments/external-files/d431bfc51ec6516b-米粉卡和米粉卡Pro1029_12_6542f25ec5d93867f64b0e77e15ad893.jpg",
+      "method": "direct-encoded",
+      "error": null,
+      "attempts": 1,
+      "status": 200
+    },
+    {
+      "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/米粉卡和米粉卡Pro1029_15_f1ffd6286cd364b90be68be557434ed4.jpg",
+      "sources": [
+        "storage/view/Home/Spread/product_show/com-mifen.blade.php"
+      ],
+      "ok": true,
+      "bytes": 22652,
+      "sha256": "f03366cd9cadea00299ed543c76b90124693c9204071b2048a944f5becfad8b6",
+      "local_path": "attachments/external-files/a20243d46ba8c1cc-米粉卡和米粉卡Pro1029_15_f1ffd6286cd364b90be68be557434ed4.jpg",
+      "method": "direct-encoded",
+      "error": null,
+      "attempts": 1,
+      "status": 200
+    },
+    {
+      "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/米粉卡和米粉卡Pro1029_11_a9c9fa87836a4a770d0b1d7b5d30a7e7.jpg",
+      "sources": [
+        "storage/view/Home/Spread/product_show/com-mifen.blade.php"
+      ],
+      "ok": false,
+      "bytes": 0,
+      "sha256": null,
+      "local_path": null,
+      "method": null,
+      "error": "HTTP 404; wayback failed: HTTPError",
+      "attempts": 1,
+      "status": 404
+    },
+    {
+      "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/米粉卡和米粉卡Pro1029_16_54baf5b104f963f15e828d7e99497903.jpg",
+      "sources": [
+        "storage/view/Home/Spread/product_show/com-mifen.blade.php"
+      ],
+      "ok": true,
+      "bytes": 22346,
+      "sha256": "d17eff095200e79567669e890932b5ea4636d9db412a975594d0bbc610365b56",
+      "local_path": "attachments/external-files/e82dc453adf13f6f-米粉卡和米粉卡Pro1029_16_54baf5b104f963f15e828d7e99497903.jpg",
+      "method": "direct-encoded",
+      "error": null,
+      "attempts": 1,
+      "status": 200
+    },
+    {
+      "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/蚂蚁宝卡_06_ca864101a028893446229df71c29bd28.jpg",
+      "sources": [
+        "storage/view/Home/Spread/product_show/com-mayibao.blade.php"
+      ],
+      "ok": true,
+      "bytes": 9936,
+      "sha256": "e8ec45edabdb39d95e4e1110200dbcbe3385567ff3577b8475c07772be8f0d55",
+      "local_path": "attachments/external-files/5f62a7ae37b257f1-蚂蚁宝卡_06_ca864101a028893446229df71c29bd28.jpg",
+      "method": "direct-encoded",
+      "error": null,
+      "attempts": 1,
+      "status": 200
+    },
+    {
+      "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/蚂蚁宝卡_07_8bbcd6cff4a21625fffa982dcc2fb120.jpg",
+      "sources": [
+        "storage/view/Home/Spread/product_show/com-mayibao.blade.php"
+      ],
+      "ok": true,
+      "bytes": 11002,
+      "sha256": "6aafe1ba1c5cc178ee090da8926e6554541c217cf7709999ed0cd2425436b1eb",
+      "local_path": "attachments/external-files/d5b02fe888c0add1-蚂蚁宝卡_07_8bbcd6cff4a21625fffa982dcc2fb120.jpg",
+      "method": "direct-encoded",
+      "error": null,
+      "attempts": 1,
+      "status": 200
+    },
+    {
+      "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/蚂蚁宝卡_08_250188cf26174df502dc69da4f5bd1f6.jpg",
+      "sources": [
+        "storage/view/Home/Spread/product_show/com-mayibao.blade.php"
+      ],
+      "ok": true,
+      "bytes": 9860,
+      "sha256": "b162d8fe7e9935de2b80d3a63175e0afd1484234d63998d2e739fc5b20f70498",
+      "local_path": "attachments/external-files/7cd6cc8538fd1cd7-蚂蚁宝卡_08_250188cf26174df502dc69da4f5bd1f6.jpg",
+      "method": "direct-encoded",
+      "error": null,
+      "attempts": 1,
+      "status": 200
+    },
+    {
+      "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/蚂蚁宝卡_09_3f5285d2375e883ef98d16395a66b337.jpg",
+      "sources": [
+        "storage/view/Home/Spread/product_show/com-mayibao.blade.php"
+      ],
+      "ok": true,
+      "bytes": 14136,
+      "sha256": "8a9b93148aa25aae326f82ede1a6553cf59c8ca0373716254e8c179fbd2cba18",
+      "local_path": "attachments/external-files/9c7583beb3c0bef5-蚂蚁宝卡_09_3f5285d2375e883ef98d16395a66b337.jpg",
+      "method": "direct-encoded",
+      "error": null,
+      "attempts": 1,
+      "status": 200
+    },
+    {
+      "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/蚂蚁宝卡_10_fb9226e38ea5b0527c97328358183cc9.jpg",
+      "sources": [
+        "storage/view/Home/Spread/product_show/com-mayibao.blade.php"
+      ],
+      "ok": true,
+      "bytes": 13646,
+      "sha256": "79b3a0cea11724fceec1df65a4bb2aaa95524cbfcd91956a98ade1833a1d818e",
+      "local_path": "attachments/external-files/edc722dd1aa65005-蚂蚁宝卡_10_fb9226e38ea5b0527c97328358183cc9.jpg",
+      "method": "direct-encoded",
+      "error": null,
+      "attempts": 1,
+      "status": 200
+    },
+    {
+      "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/蚂蚁宝卡_11_802dd1ce6865e7bc7849fceb5a96d31c.jpg",
+      "sources": [
+        "storage/view/Home/Spread/product_show/com-mayibao.blade.php"
+      ],
+      "ok": true,
+      "bytes": 13312,
+      "sha256": "6064cfc2309a24dd123de957de4bde41a32b7a15610f216bab7f9b0218cf89c9",
+      "local_path": "attachments/external-files/758a0305bb8eeda1-蚂蚁宝卡_11_802dd1ce6865e7bc7849fceb5a96d31c.jpg",
+      "method": "direct-encoded",
+      "error": null,
+      "attempts": 1,
+      "status": 200
+    },
+    {
+      "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/蚂蚁宝卡_12_b31a449aca9d86c8d2127f369e06f195.jpg",
+      "sources": [
+        "storage/view/Home/Spread/product_show/com-mayibao.blade.php"
+      ],
+      "ok": true,
+      "bytes": 9092,
+      "sha256": "9b44860caad30fd6d4a9482e559ff3c969bcc6e2d4a79cb9b94436690435a16b",
+      "local_path": "attachments/external-files/ec23f21c60148fff-蚂蚁宝卡_12_b31a449aca9d86c8d2127f369e06f195.jpg",
+      "method": "direct-encoded",
+      "error": null,
+      "attempts": 1,
+      "status": 200
+    },
+    {
+      "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/蚂蚁宝卡_14_96f77fd6d019e5aaae43e476db4fba10.jpg",
+      "sources": [
+        "storage/view/Home/Spread/product_show/com-mayibao.blade.php"
+      ],
+      "ok": true,
+      "bytes": 7914,
+      "sha256": "14b0749ed22b8633197a42f0b020562efd2da0339b36035b3530506675366b47",
+      "local_path": "attachments/external-files/fc52b053b05f2183-蚂蚁宝卡_14_96f77fd6d019e5aaae43e476db4fba10.jpg",
+      "method": "direct-encoded",
+      "error": null,
+      "attempts": 1,
+      "status": 200
+    },
+    {
+      "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/蚂蚁宝卡_13_bd6b09e506ac98b62f1dd63a0d070578.jpg",
+      "sources": [
+        "storage/view/Home/Spread/product_show/com-mayibao.blade.php"
+      ],
+      "ok": true,
+      "bytes": 8436,
+      "sha256": "1dc258f398487366e0b84de068d077eb749b2d6499cb53d43538403f31a88aa4",
+      "local_path": "attachments/external-files/5e0a601fdf9f0519-蚂蚁宝卡_13_bd6b09e506ac98b62f1dd63a0d070578.jpg",
+      "method": "direct-encoded",
+      "error": null,
+      "attempts": 1,
+      "status": 200
+    },
+    {
+      "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/钉钉宝卡_04_704f37864b9609d64d1be395c207f968.jpg",
+      "sources": [
+        "storage/view/Home/Spread/product_show/com-dingding.blade.php"
+      ],
+      "ok": true,
+      "bytes": 14912,
+      "sha256": "4fc7310862f46e61f6b8a845ffceb5476f25e8d0ce29758560beed09523fde21",
+      "local_path": "attachments/external-files/f8dc4980819dfaf9-钉钉宝卡_04_704f37864b9609d64d1be395c207f968.jpg",
+      "method": "direct-encoded",
+      "error": null,
+      "attempts": 1,
+      "status": 200
+    },
+    {
+      "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/钉钉宝卡_11_913c27b132799b6504aaf54961d7dc6b.jpg",
+      "sources": [
+        "storage/view/Home/Spread/product_show/com-dingding.blade.php"
+      ],
+      "ok": true,
+      "bytes": 3410,
+      "sha256": "af4812f5e2b6b4831bd27a4834aa9d7699a86636bc9c21b7d5b8e72427f90652",
+      "local_path": "attachments/external-files/a219b6dae7e62cbe-钉钉宝卡_11_913c27b132799b6504aaf54961d7dc6b.jpg",
+      "method": "direct-encoded",
+      "error": null,
+      "attempts": 1,
+      "status": 200
+    },
+    {
+      "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/钉钉宝卡_07_b6c3eb068fd5a557df9a5174ec96b6a7.jpg",
+      "sources": [
+        "storage/view/Home/Spread/product_show/com-dingding.blade.php"
+      ],
+      "ok": true,
+      "bytes": 9498,
+      "sha256": "c2e555a51b36de05384fd151363f4e9882dead6c55a0ef7a67dbf1cd20d29fc5",
+      "local_path": "attachments/external-files/7dfa0455ef55d3a0-钉钉宝卡_07_b6c3eb068fd5a557df9a5174ec96b6a7.jpg",
+      "method": "direct-encoded",
+      "error": null,
+      "attempts": 1,
+      "status": 200
+    },
+    {
+      "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/钉钉宝卡_09_888345d447a3f0f4dac655e74d6a77c6.jpg",
+      "sources": [
+        "storage/view/Home/Spread/product_show/com-dingding.blade.php"
+      ],
+      "ok": true,
+      "bytes": 21404,
+      "sha256": "d9e9e95d9208f7616c0a5c321d28d985b3c362429897e3c1aa596f6bd9dced6d",
+      "local_path": "attachments/external-files/08f787884b8ca7ce-钉钉宝卡_09_888345d447a3f0f4dac655e74d6a77c6.jpg",
+      "method": "direct-encoded",
+      "error": null,
+      "attempts": 1,
+      "status": 200
+    },
+    {
+      "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/钉钉宝卡_10_2a0994622d7db51f84ec8449da7fad13.jpg",
+      "sources": [
+        "storage/view/Home/Spread/product_show/com-dingding.blade.php"
+      ],
+      "ok": true,
+      "bytes": 21568,
+      "sha256": "ddb42a763f66aa5a294b6b2c9e13b8dad2118dab1d2a741f33df9f0661c1d489",
+      "local_path": "attachments/external-files/25297b1c420acf3d-钉钉宝卡_10_2a0994622d7db51f84ec8449da7fad13.jpg",
+      "method": "direct-encoded",
+      "error": null,
+      "attempts": 1,
+      "status": 200
+    },
+    {
+      "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/钉钉宝卡_08_18a9c5217e776e4be4f4b57f3f3e3225.jpg",
+      "sources": [
+        "storage/view/Home/Spread/product_show/com-dingding.blade.php"
+      ],
+      "ok": true,
+      "bytes": 22188,
+      "sha256": "b16320f8207362cb0988b98097725e43b9244266c32ccbfb647e3d4fc89aa496",
+      "local_path": "attachments/external-files/b8e3002470113ac3-钉钉宝卡_08_18a9c5217e776e4be4f4b57f3f3e3225.jpg",
+      "method": "direct-encoded",
+      "error": null,
+      "attempts": 1,
+      "status": 200
+    },
+    {
+      "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/阿里宝卡_07_0b61eba251300bbc349bfebde8034790.jpg",
+      "sources": [
+        "storage/view/Home/Spread/product_show/com-baoka.blade.php"
+      ],
+      "ok": true,
+      "bytes": 8704,
+      "sha256": "defdf516464d9911f52100716038b015398f31f302962acaa11066af18fe8596",
+      "local_path": "attachments/external-files/88acbd56609bf932-阿里宝卡_07_0b61eba251300bbc349bfebde8034790.jpg",
+      "method": "direct-encoded",
+      "error": null,
+      "attempts": 1,
+      "status": 200
+    },
+    {
+      "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/阿里宝卡_08_0b7df8abedebc5b5866b897dd7f79ede.jpg",
+      "sources": [
+        "storage/view/Home/Spread/product_show/com-baoka.blade.php"
+      ],
+      "ok": true,
+      "bytes": 14458,
+      "sha256": "87084663b66f25f462dfe230905945eb653a4e79ad0d1732af03d2a50f383d02",
+      "local_path": "attachments/external-files/e97587361da162a0-阿里宝卡_08_0b7df8abedebc5b5866b897dd7f79ede.jpg",
+      "method": "direct-encoded",
+      "error": null,
+      "attempts": 1,
+      "status": 200
+    },
+    {
+      "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/阿里宝卡_10_d8fabbe00870193b0d3c344923bf705a.jpg",
+      "sources": [
+        "storage/view/Home/Spread/product_show/com-baoka.blade.php"
+      ],
+      "ok": true,
+      "bytes": 12164,
+      "sha256": "4868da95bfc1b3f97d101e46288edf78e660560312f9c86c94ef0c3303378bf2",
+      "local_path": "attachments/external-files/090536b17ae403b5-阿里宝卡_10_d8fabbe00870193b0d3c344923bf705a.jpg",
+      "method": "direct-encoded",
+      "error": null,
+      "attempts": 1,
+      "status": 200
+    },
+    {
+      "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/阿里宝卡_11_9b98e7d679d1b5b3d66736ff0c7c8f8e.jpg",
+      "sources": [
+        "storage/view/Home/Spread/product_show/com-baoka.blade.php"
+      ],
+      "ok": true,
+      "bytes": 13632,
+      "sha256": "e027cc53d1e45784bf425a45c227c365febb9811542449ec684a0d0aaa5e903c",
+      "local_path": "attachments/external-files/8f17127ae73d342b-阿里宝卡_11_9b98e7d679d1b5b3d66736ff0c7c8f8e.jpg",
+      "method": "direct-encoded",
+      "error": null,
+      "attempts": 1,
+      "status": 200
+    },
+    {
+      "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/阿里宝卡_09_69a3482ede40df3fcc70a03f6b1442b7.jpg",
+      "sources": [
+        "storage/view/Home/Spread/product_show/com-baoka.blade.php"
+      ],
+      "ok": true,
+      "bytes": 9154,
+      "sha256": "788bcfe91084174407cede05a6729aaa37f18a14090e8a5bd64d09c2f66e6ecc",
+      "local_path": "attachments/external-files/8ceb0c8a52f54bc1-阿里宝卡_09_69a3482ede40df3fcc70a03f6b1442b7.jpg",
+      "method": "direct-encoded",
+      "error": null,
+      "attempts": 1,
+      "status": 200
+    },
+    {
+      "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/阿里宝卡_12_451fa3e7a7d0ac04f098913f0442165e.jpg",
+      "sources": [
+        "storage/view/Home/Spread/product_show/com-baoka.blade.php"
+      ],
+      "ok": true,
+      "bytes": 13760,
+      "sha256": "a1052a600b3b8a8e18dd1956b3a0f13ec413c3eb82754c3d229eff70f9bc949e",
+      "local_path": "attachments/external-files/2f948c00aaa6837a-阿里宝卡_12_451fa3e7a7d0ac04f098913f0442165e.jpg",
+      "method": "direct-encoded",
+      "error": null,
+      "attempts": 1,
+      "status": 200
+    },
+    {
+      "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/阿里宝卡（月租宝）_02_ad64de98302540d8a3f7790317327349.jpg",
+      "sources": [
+        "storage/view/Home/Spread/product_show/com-baoka.blade.php"
+      ],
+      "ok": true,
+      "bytes": 8886,
+      "sha256": "346012c53a0202c169a1e91833d620507bbdfc32e413afb5e7d77e8e76b97717",
+      "local_path": "attachments/external-files/d1675df3e6a92f96-阿里宝卡_月租宝__02_ad64de98302540d8a3f7790317327349.jpg",
+      "method": "direct-encoded",
+      "error": null,
+      "attempts": 1,
+      "status": 200
+    },
+    {
+      "url": "https://res.mall.10010.cn/mall/scaffold-img/headImage/20201023【通用】l卡落地页2020移动端_03_71e6d63f4c11c9c51ae85c8d5f860d9d.jpg",
+      "sources": [
+        "storage/view/Home/Spread/product_show/com-bilibili.blade.php"
+      ],
+      "ok": true,
+      "bytes": 24754,
+      "sha256": "0b7019a660c272ce997a47e4a9247219bca0de43f142a647f76f4e82c848b15f",
+      "local_path": "attachments/external-files/31ace3f84d530001-20201023_通用_l卡落地页2020移动端_03_71e6d63f4c11c9c51ae85c8d5f860d9d.jpg",
+      "method": "direct-encoded",
+      "error": null,
+      "attempts": 1,
+      "status": 200
+    },
+    {
+      "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/阿里宝卡（月租宝）_03_e32ef6c6dda43731d18697277c368165.jpg",
+      "sources": [
+        "storage/view/Home/Spread/product_show/com-baoka.blade.php"
+      ],
+      "ok": true,
+      "bytes": 13296,
+      "sha256": "a636bb401c4075c7ad518cd0a25b0a5b487959f9431886e17f9cbb051c0a53bc",
+      "local_path": "attachments/external-files/b85132e285869563-阿里宝卡_月租宝__03_e32ef6c6dda43731d18697277c368165.jpg",
+      "method": "direct-encoded",
+      "error": null,
+      "attempts": 1,
+      "status": 200
+    },
+    {
+      "url": "https://res.mall.10010.cn/mall/scaffold-img/headImage/20201023【通用】l卡落地页2020移动端_04_cc437d4e4e3c14508f2d8e6e474807eb.jpg",
+      "sources": [
+        "storage/view/Home/Spread/product_show/com-bilibili.blade.php"
+      ],
+      "ok": true,
+      "bytes": 20584,
+      "sha256": "2e29f83291be6dd633b51569514958a86e21ef7e0522b1f37fb024b78345d498",
+      "local_path": "attachments/external-files/17b1d228ff18995d-20201023_通用_l卡落地页2020移动端_04_cc437d4e4e3c14508f2d8e6e474807eb.jpg",
+      "method": "direct-encoded",
+      "error": null,
+      "attempts": 1,
+      "status": 200
+    },
+    {
+      "url": "https://res.mall.10010.cn/mall/scaffold-img/headImage/20201023【通用】l卡落地页2020移动端_01_ceb755d98ee3cd73133121bb3e253697.jpg",
+      "sources": [
+        "storage/view/Home/Spread/product_show/com-bilibili.blade.php"
+      ],
+      "ok": true,
+      "bytes": 18004,
+      "sha256": "a8f726f486c0735801bbb18fda9b377ff217b2c1c69646885319dc0f1e57e9c2",
+      "local_path": "attachments/external-files/4fece07894feddb4-20201023_通用_l卡落地页2020移动端_01_ceb755d98ee3cd73133121bb3e253697.jpg",
+      "method": "direct-encoded",
+      "error": null,
+      "attempts": 1,
+      "status": 200
+    },
+    {
+      "url": "https://res.mall.10010.cn/mall/scaffold-img/headImage/20201023【通用】l卡落地页2020移动端_02_6dd054191d750a13fd89bfd46fc4c756.jpg",
+      "sources": [
+        "storage/view/Home/Spread/product_show/com-bilibili.blade.php"
+      ],
+      "ok": true,
+      "bytes": 23728,
+      "sha256": "d9492656e16725af6fdc9c0a8dc4f86c6a215eabc411869ddc5d18434e6b8f5f",
+      "local_path": "attachments/external-files/3bc49611a21231bf-20201023_通用_l卡落地页2020移动端_02_6dd054191d750a13fd89bfd46fc4c756.jpg",
+      "method": "direct-encoded",
+      "error": null,
+      "attempts": 1,
+      "status": 200
+    },
+    {
+      "url": "https://res.mall.10010.cn/mall/scaffold-img/headImage/20201023【通用】l卡落地页2020移动端_05_c00615a08492f965450a78826d5b3740.jpg",
+      "sources": [
+        "storage/view/Home/Spread/product_show/com-bilibili.blade.php"
+      ],
+      "ok": true,
+      "bytes": 5660,
+      "sha256": "cbe631ab807a6e68d277c83f29d98d8e47bcb1d873ac9ac3a53f1c9bd9d06a27",
+      "local_path": "attachments/external-files/2a2d92f0286ac935-20201023_通用_l卡落地页2020移动端_05_c00615a08492f965450a78826d5b3740.jpg",
+      "method": "direct-encoded",
+      "error": null,
+      "attempts": 1,
+      "status": 200
+    },
+    {
+      "url": "https://res.mall.10010.cn/mall/scaffold-img/headImage/王卡通用落地页（三卡面）-20200803_01_3128c59c757d969aec2ba4a51f96e92e.jpg",
+      "sources": [
+        "storage/view/Home/Spread/product_show/com-dawangka.blade.php"
+      ],
+      "ok": true,
+      "bytes": 5010,
+      "sha256": "50563898520e676179a98fbc67b448673ec2887c4213749188244f00b26e5fd6",
+      "local_path": "attachments/external-files/450f15d1222ab082-王卡通用落地页_三卡面_-20200803_01_3128c59c757d969aec2ba4a51f96e92e.jpg",
+      "method": "direct-encoded",
+      "error": null,
+      "attempts": 1,
+      "status": 200
+    },
+    {
+      "url": "https://res.mall.10010.cn/mall/scaffold-img/headImage/王卡通用落地页（三卡面）_02_c28c7b860a5aaba5a8ec98df8acc7564.jpg",
+      "sources": [
+        "storage/view/Home/Spread/product_show/com-dawangka.blade.php"
+      ],
+      "ok": true,
+      "bytes": 7468,
+      "sha256": "195dc3d9edfe9b00dc4b63b7756d48183c86e791f89f602c70ed5cc52c2465f6",
+      "local_path": "attachments/external-files/d47a0b534713dde5-王卡通用落地页_三卡面__02_c28c7b860a5aaba5a8ec98df8acc7564.jpg",
+      "method": "direct-encoded",
+      "error": null,
+      "attempts": 1,
+      "status": 200
+    },
+    {
+      "url": "https://res.mall.10010.cn/mall/scaffold-img/headImage/王卡通用落地页（三卡面）_03_8983401aea07638a52a4804b3983ae0d.jpg",
+      "sources": [
+        "storage/view/Home/Spread/product_show/com-dawangka.blade.php"
+      ],
+      "ok": true,
+      "bytes": 7402,
+      "sha256": "c520b824ac88298a7a3ebc2dbaae098b964a6e253abf8e2c200930a06f2ebc6f",
+      "local_path": "attachments/external-files/91ac279862d18e59-王卡通用落地页_三卡面__03_8983401aea07638a52a4804b3983ae0d.jpg",
+      "method": "direct-encoded",
+      "error": null,
+      "attempts": 1,
+      "status": 200
+    },
+    {
+      "url": "https://res.mall.10010.cn/mall/scaffold-img/headImage/王卡通用落地页（三卡面）_04_a679eeb5877af71e746cc29f51de3adc.jpg",
+      "sources": [
+        "storage/view/Home/Spread/product_show/com-dawangka.blade.php"
+      ],
+      "ok": true,
+      "bytes": 9040,
+      "sha256": "6745297a262fe9f06a16290096bf88949f885142f15539c9f5f23a41c914640d",
+      "local_path": "attachments/external-files/410ad9b389342080-王卡通用落地页_三卡面__04_a679eeb5877af71e746cc29f51de3adc.jpg",
+      "method": "direct-encoded",
+      "error": null,
+      "attempts": 1,
+      "status": 200
+    },
+    {
+      "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/钉钉宝卡_06_d3c9e2aa194fbf609661517e2e7b0dd3.jpg",
+      "sources": [
+        "storage/view/Home/Spread/product_show/com-dingding.blade.php"
+      ],
+      "ok": false,
+      "bytes": 0,
+      "sha256": null,
+      "local_path": null,
+      "method": null,
+      "error": "HTTP 404; wayback failed: HTTPError",
+      "attempts": 1,
+      "status": 404
+    },
+    {
+      "url": "https://res.mall.10010.cn/mall/scaffold-img/detailImage/钉钉宝卡_05_71e650b5af53eb6948cc9ffbd366fa5a.jpg",
+      "sources": [
+        "storage/view/Home/Spread/product_show/com-dingding.blade.php"
+      ],
+      "ok": false,
+      "bytes": 0,
+      "sha256": null,
+      "local_path": null,
+      "method": null,
+      "error": "HTTP 404; wayback failed: HTTPError",
+      "attempts": 1,
+      "status": 404
+    },
+    {
+      "url": "https://res.mall.10010.cn/mall/scaffold-img/headImage/王卡通用落地页（三卡面）_05_7f402361b4e85d81c59e0e81a038cff9.jpg",
+      "sources": [
+        "storage/view/Home/Spread/product_show/com-dawangka.blade.php"
+      ],
+      "ok": true,
+      "bytes": 6620,
+      "sha256": "8c33d436c26604d5201cc9de3cdfb5861ded43416e6365d7fa879e9bbaa94831",
+      "local_path": "attachments/external-files/268d5099aaf699a3-王卡通用落地页_三卡面__05_7f402361b4e85d81c59e0e81a038cff9.jpg",
+      "method": "direct-encoded",
+      "error": null,
+      "attempts": 1,
+      "status": 200
+    },
+    {
+      "url": "https://res.mall.10010.cn/mall/scaffold-img/headImage/王卡通用落地页（三卡面）_06_b6d70d1403ff72a590f3d0c685e9f2e9.jpg",
+      "sources": [
+        "storage/view/Home/Spread/product_show/com-dawangka.blade.php"
+      ],
+      "ok": true,
+      "bytes": 2146,
+      "sha256": "d20d613c8047a1265d5fbef3d35abd0227c742e597c9789f4353ae117906310c",
+      "local_path": "attachments/external-files/aad6d9479bed5356-王卡通用落地页_三卡面__06_b6d70d1403ff72a590f3d0c685e9f2e9.jpg",
+      "method": "direct-encoded",
+      "error": null,
+      "attempts": 1,
+      "status": 200
+    },
+    {
+      "url": "https://res.mall.10010.cn/mall/scaffold-img/headImage/王卡通用落地页（三卡面）_07_c30235272faa1633ae0d2816a49355c6.jpg",
+      "sources": [
+        "storage/view/Home/Spread/product_show/com-dawangka.blade.php"
+      ],
+      "ok": true,
+      "bytes": 1250,
+      "sha256": "8efe55e60fe1dde4ca42aca97036769f2c5cb0fbb318365c9968a1e78bc72ce6",
+      "local_path": "attachments/external-files/6e89785c2237c3a1-王卡通用落地页_三卡面__07_c30235272faa1633ae0d2816a49355c6.jpg",
+      "method": "direct-encoded",
+      "error": null,
+      "attempts": 1,
+      "status": 200
+    },
+    {
+      "url": "https://res.mall.10010.cn/mall/scaffold-img/headImage/懂我卡--无语音_01_925a7424fde366ceeea2113a01e49b2e.jpg",
+      "sources": [
+        "storage/view/Home/Spread/product_show/com-dongwo.blade.php"
+      ],
+      "ok": false,
+      "bytes": 0,
+      "sha256": null,
+      "local_path": null,
+      "method": null,
+      "error": "HTTP 404; wayback failed: HTTPError",
+      "attempts": 1,
+      "status": 404
+    },
+    {
+      "url": "https://res.mall.10010.cn/mall/scaffold-img/headImage/懂我卡--无语音_03_05a0512956ad8a94189555576c5e605d.jpg",
+      "sources": [
+        "storage/view/Home/Spread/product_show/com-dongwo.blade.php"
+      ],
+      "ok": false,
+      "bytes": 0,
+      "sha256": null,
+      "local_path": null,
+      "method": null,
+      "error": "HTTP 404; wayback failed: HTTPError",
+      "attempts": 1,
+      "status": 404
+    },
+    {
+      "url": "https://res.mall.10010.cn/mall/scaffold-img/headImage/懂我卡--无语音_02_9b419af235ffef44ce0f238523c11a32.jpg",
+      "sources": [
+        "storage/view/Home/Spread/product_show/com-dongwo.blade.php"
+      ],
+      "ok": false,
+      "bytes": 0,
+      "sha256": null,
+      "local_path": null,
+      "method": null,
+      "error": "HTTP 404; wayback failed: HTTPError",
+      "attempts": 1,
+      "status": 404
+    },
+    {
+      "url": "https://res.mall.10010.cn/mall/scaffold-img/headImage/懂我卡--无语音_05_a746fa7407257c0b2c52738a44d5a83e.jpg",
+      "sources": [
+        "storage/view/Home/Spread/product_show/com-dongwo.blade.php"
+      ],
+      "ok": false,
+      "bytes": 0,
+      "sha256": null,
+      "local_path": null,
+      "method": null,
+      "error": "HTTP 404; wayback failed: HTTPError",
+      "attempts": 1,
+      "status": 404
+    },
+    {
+      "url": "https://res.mall.10010.cn/mall/scaffold-img/headImage/懂我卡--无语音_04_698577f911c91d742f2a1108051f1a69.jpg",
+      "sources": [
+        "storage/view/Home/Spread/product_show/com-dongwo.blade.php"
+      ],
+      "ok": false,
+      "bytes": 0,
+      "sha256": null,
+      "local_path": null,
+      "method": null,
+      "error": "HTTP 404; wayback failed: HTTPError",
+      "attempts": 1,
+      "status": 404
+    },
+    {
+      "url": "https://res.mall.10010.cn/mall/scaffold-img/headImage/蚂蚁宝卡_05_e974957bcc5b37d64c3f881757154920.jpg",
+      "sources": [
+        "storage/view/Home/Spread/product_show/com-mayibao.blade.php"
+      ],
+      "ok": true,
+      "bytes": 1618,
+      "sha256": "5de0fad48203299f10cf03ded903088db166520a7631a1c8eeb18bcedc67846b",
+      "local_path": "attachments/external-files/fca1f0a1a1bff9f7-蚂蚁宝卡_05_e974957bcc5b37d64c3f881757154920.jpg",
+      "method": "direct-encoded",
+      "error": null,
+      "attempts": 1,
+      "status": 200
+    },
+    {
+      "url": "https://res.mall.10010.cn/mall/scaffold-img/headImage/阿里宝卡_01_f5d7905408e72cef236701b5ffcfe2d4.jpg",
+      "sources": [
+        "storage/view/Home/Spread/product_show/com-baoka.blade.php"
+      ],
+      "ok": true,
+      "bytes": 9220,
+      "sha256": "f6e849451ff97183f83a16cd941c45f287aef78ef5a132975a8598d9c6e9c8ec",
+      "local_path": "attachments/external-files/928bb4bcbf6870f6-阿里宝卡_01_f5d7905408e72cef236701b5ffcfe2d4.jpg",
+      "method": "direct-encoded",
+      "error": null,
+      "attempts": 1,
+      "status": 200
+    },
+    {
+      "url": "https://res.mall.10010.cn/mall/scaffold-img/headImage/阿里宝卡_02_f8d3bb911a9c8d980a9fab00a004e740.jpg",
+      "sources": [
+        "storage/view/Home/Spread/product_show/com-baoka.blade.php"
+      ],
+      "ok": true,
+      "bytes": 21040,
+      "sha256": "b8578bf3fabc7dccd539b35e66e6413ffeaafa36e97610239ddfe38045cc3158",
+      "local_path": "attachments/external-files/1f1304b575757647-阿里宝卡_02_f8d3bb911a9c8d980a9fab00a004e740.jpg",
+      "method": "direct-encoded",
+      "error": null,
+      "attempts": 1,
+      "status": 200
+    },
+    {
+      "url": "https://res.mall.10010.cn/mall/scaffold-img/headImage/阿里宝卡_02_f8d3bb911a9c8d980a9fab00a004e740_9ca466a6dd3bccddabceee7a58d9a742.jpg",
+      "sources": [
+        "storage/view/Home/Spread/product_show/com-mayibao.blade.php"
+      ],
+      "ok": true,
+      "bytes": 21040,
+      "sha256": "b8578bf3fabc7dccd539b35e66e6413ffeaafa36e97610239ddfe38045cc3158",
+      "local_path": "attachments/external-files/1547b649951b0602-阿里宝卡_02_f8d3bb911a9c8d980a9fab00a004e740_9ca466a6dd3bccddabceee7a58d9a742.jpg",
+      "method": "direct-encoded",
+      "error": null,
+      "attempts": 1,
+      "status": 200
+    },
+    {
+      "url": "https://res.mall.10010.cn/mall/scaffold-img/headImage/阿里宝卡_01_f5d7905408e72cef236701b5ffcfe2d4_b1b703a354863be4d28b394aa280cdb4.jpg",
+      "sources": [
+        "storage/view/Home/Spread/product_show/com-mayibao.blade.php"
+      ],
+      "ok": true,
+      "bytes": 9220,
+      "sha256": "f6e849451ff97183f83a16cd941c45f287aef78ef5a132975a8598d9c6e9c8ec",
+      "local_path": "attachments/external-files/6d77739d04c875a7-阿里宝卡_01_f5d7905408e72cef236701b5ffcfe2d4_b1b703a354863be4d28b394aa280cdb4.jpg",
+      "method": "direct-encoded",
+      "error": null,
+      "attempts": 1,
+      "status": 200
+    },
+    {
+      "url": "https://res.mall.10010.cn/mall/scaffold-img/headImage/阿里宝卡_03_c4cd61b61d697f0999c274716dd278eb.jpg",
+      "sources": [
+        "storage/view/Home/Spread/product_show/com-baoka.blade.php"
+      ],
+      "ok": true,
+      "bytes": 15072,
+      "sha256": "20dd684defd66d9ef4b6edfd51d3031ee9ec92fb4d8d888df2c25e0cd26d91dc",
+      "local_path": "attachments/external-files/8bc9dfd1d5c3ffc5-阿里宝卡_03_c4cd61b61d697f0999c274716dd278eb.jpg",
+      "method": "direct-encoded",
+      "error": null,
+      "attempts": 1,
+      "status": 200
+    },
+    {
+      "url": "https://res.mall.10010.cn/mall/scaffold-img/headImage/阿里宝卡_03_c4cd61b61d697f0999c274716dd278eb_b3a263d9fc9cc577098ac0f5b3cdeee0.jpg",
+      "sources": [
+        "storage/view/Home/Spread/product_show/com-mayibao.blade.php"
+      ],
+      "ok": true,
+      "bytes": 15072,
+      "sha256": "20dd684defd66d9ef4b6edfd51d3031ee9ec92fb4d8d888df2c25e0cd26d91dc",
+      "local_path": "attachments/external-files/6b642a0524ad7fdd-阿里宝卡_03_c4cd61b61d697f0999c274716dd278eb_b3a263d9fc9cc577098ac0f5b3cdeee0.jpg",
+      "method": "direct-encoded",
+      "error": null,
+      "attempts": 1,
+      "status": 200
+    },
+    {
+      "url": "https://res.mall.10010.cn/mall/scaffold-img/optionImage/二维码_1e3982c471be62e59c35586d01c12ef5.png",
+      "sources": [
+        "storage/view/Home/Spread/product_show/com-txxuesheng.blade.php"
+      ],
+      "ok": true,
+      "bytes": 234,
+      "sha256": "84f50e83ce04cfe078d7b4aeab0baaa7a363c2319e1e59dd9c62f31cd323ed4f",
+      "local_path": "attachments/external-files/33264e142636e817-二维码_1e3982c471be62e59c35586d01c12ef5.png",
+      "method": "direct-encoded",
+      "error": null,
+      "attempts": 1,
+      "status": 200
+    },
+    {
+      "url": "https://res.mall.10010.cn/mall/scaffold-img/headImage/阿里宝卡_04_205ad350f39a00b09d067a4b385864e9.jpg",
+      "sources": [
+        "storage/view/Home/Spread/product_show/com-baoka.blade.php"
+      ],
+      "ok": true,
+      "bytes": 8368,
+      "sha256": "7396e018e552c31bcde6e3f765da35c362c0832ee7a761b9adcfc42ae38cede2",
+      "local_path": "attachments/external-files/9b66db10f624caa3-阿里宝卡_04_205ad350f39a00b09d067a4b385864e9.jpg",
+      "method": "direct-encoded",
+      "error": null,
+      "attempts": 1,
+      "status": 200
+    },
+    {
+      "url": "https://res.mall.10010.cn/mall/scaffold-img/headImage/阿里宝卡_04_205ad350f39a00b09d067a4b385864e9_3be169c94c38f21c8f8f5c8ed27d5f04.jpg",
+      "sources": [
+        "storage/view/Home/Spread/product_show/com-mayibao.blade.php"
+      ],
+      "ok": true,
+      "bytes": 8368,
+      "sha256": "7396e018e552c31bcde6e3f765da35c362c0832ee7a761b9adcfc42ae38cede2",
+      "local_path": "attachments/external-files/19ead9840ed6f0b8-阿里宝卡_04_205ad350f39a00b09d067a4b385864e9_3be169c94c38f21c8f8f5c8ed27d5f04.jpg",
+      "method": "direct-encoded",
+      "error": null,
+      "attempts": 1,
+      "status": 200
+    },
+    {
+      "url": "https://res.mall.10010.cn/mall/scaffold-img/optionImage/二维码_7aafcb6a9c12dd717d5a9412f80a0d4a.png",
+      "sources": [
+        "storage/view/Home/Spread/product_show/com-xiaowai.blade.php"
+      ],
+      "ok": true,
+      "bytes": 234,
+      "sha256": "84f50e83ce04cfe078d7b4aeab0baaa7a363c2319e1e59dd9c62f31cd323ed4f",
+      "local_path": "attachments/external-files/0d479aa06bafae2d-二维码_7aafcb6a9c12dd717d5a9412f80a0d4a.png",
+      "method": "direct-encoded",
+      "error": null,
+      "attempts": 1,
+      "status": 200
+    },
+    {
+      "url": "https://res.mall.10010.cn/mall/scaffold-img/optionImage/二维码_34cb5ddb01f51b564feb0ede4282cc47.png",
+      "sources": [
+        "storage/view/Home/Spread/product_show/com-mayibao.blade.php"
+      ],
+      "ok": true,
+      "bytes": 234,
+      "sha256": "84f50e83ce04cfe078d7b4aeab0baaa7a363c2319e1e59dd9c62f31cd323ed4f",
+      "local_path": "attachments/external-files/9788cc3e86ec83bc-二维码_34cb5ddb01f51b564feb0ede4282cc47.png",
+      "method": "direct-encoded",
+      "error": null,
+      "attempts": 1,
+      "status": 200
+    },
+    {
+      "url": "https://res.mall.10010.cn/mall/scaffold-img/optionImage/二维码_954be8d2bc76694a353dcfd5f6ca0c19.png",
+      "sources": [
+        "storage/view/Home/Spread/product_show/com-dongwo.blade.php"
+      ],
+      "ok": true,
+      "bytes": 234,
+      "sha256": "84f50e83ce04cfe078d7b4aeab0baaa7a363c2319e1e59dd9c62f31cd323ed4f",
+      "local_path": "attachments/external-files/d85bf294aaf47111-二维码_954be8d2bc76694a353dcfd5f6ca0c19.png",
+      "method": "direct-encoded",
+      "error": null,
+      "attempts": 1,
+      "status": 200
+    },
+    {
+      "url": "https://res.mall.10010.cn/mall/scaffold-img/optionImage/二维码_8338d2c12c1efc9325dba02877134573.png",
+      "sources": [
+        "storage/view/Home/Spread/product_show/com-mifen.blade.php"
+      ],
+      "ok": true,
+      "bytes": 234,
+      "sha256": "84f50e83ce04cfe078d7b4aeab0baaa7a363c2319e1e59dd9c62f31cd323ed4f",
+      "local_path": "attachments/external-files/363776150269d1db-二维码_8338d2c12c1efc9325dba02877134573.png",
+      "method": "direct-encoded",
+      "error": null,
+      "attempts": 1,
+      "status": 200
+    },
+    {
+      "url": "https://res.mall.10010.cn/mall/scaffold-img/optionImage/二维码_a84bdd452f521c0732ad71a2c98ac54d.png",
+      "sources": [
+        "storage/view/Home/Spread/product_show/com-fuxiang.blade.php"
+      ],
+      "ok": true,
+      "bytes": 234,
+      "sha256": "84f50e83ce04cfe078d7b4aeab0baaa7a363c2319e1e59dd9c62f31cd323ed4f",
+      "local_path": "attachments/external-files/0d4f0e9ec712df88-二维码_a84bdd452f521c0732ad71a2c98ac54d.png",
+      "method": "direct-encoded",
+      "error": null,
+      "attempts": 1,
+      "status": 200
+    },
+    {
+      "url": "https://res.mall.10010.cn/mall/scaffold-img/optionImage/二维码_f5c5b3d75a777ecf5ae20b7afddaac7a.png",
+      "sources": [
+        "storage/view/Home/Spread/product_show/com-bilibili.blade.php",
+        "storage/view/Home/Spread/product_show/com-dawangka.blade.php",
+        "storage/view/Home/Spread/product_show/com-tianshen.blade.php"
+      ],
+      "ok": true,
+      "bytes": 234,
+      "sha256": "84f50e83ce04cfe078d7b4aeab0baaa7a363c2319e1e59dd9c62f31cd323ed4f",
+      "local_path": "attachments/external-files/18ad6619e7856366-二维码_f5c5b3d75a777ecf5ae20b7afddaac7a.png",
+      "method": "direct-encoded",
+      "error": null,
+      "attempts": 1,
+      "status": 200
+    },
+    {
+      "url": "https://res.mall.10010.cn/mall/scaffold-img/optionImage/分享_025c9f4121417bf437c961a858ab406d.png",
+      "sources": [
+        "storage/view/Home/Spread/product_show/com-mifen.blade.php"
+      ],
+      "ok": true,
+      "bytes": 294,
+      "sha256": "e8878fa6ab2d5d826b134d28e79dffa1502ed3751e9241c45a0c922a79bcf1f5",
+      "local_path": "attachments/external-files/24fdae14238cf771-分享_025c9f4121417bf437c961a858ab406d.png",
+      "method": "direct-encoded",
+      "error": null,
+      "attempts": 1,
+      "status": 200
+    },
+    {
+      "url": "https://res.mall.10010.cn/mall/scaffold-img/optionImage/分享_11db1fe69bc0ab3b849ea6bff41a5ce2.png",
+      "sources": [
+        "storage/view/Home/Spread/product_show/com-txxuesheng.blade.php"
+      ],
+      "ok": true,
+      "bytes": 294,
+      "sha256": "e8878fa6ab2d5d826b134d28e79dffa1502ed3751e9241c45a0c922a79bcf1f5",
+      "local_path": "attachments/external-files/5ef671334ba9fbb4-分享_11db1fe69bc0ab3b849ea6bff41a5ce2.png",
+      "method": "direct-encoded",
+      "error": null,
+      "attempts": 1,
+      "status": 200
+    },
+    {
+      "url": "https://res.mall.10010.cn/mall/scaffold-img/optionImage/分享_2e53c732a0cce763bb13470e706fde5b.png",
+      "sources": [
+        "storage/view/Home/Spread/product_show/com-dongwo.blade.php"
+      ],
+      "ok": true,
+      "bytes": 294,
+      "sha256": "e8878fa6ab2d5d826b134d28e79dffa1502ed3751e9241c45a0c922a79bcf1f5",
+      "local_path": "attachments/external-files/04463f15c00f1e1f-分享_2e53c732a0cce763bb13470e706fde5b.png",
+      "method": "direct-encoded",
+      "error": null,
+      "attempts": 1,
+      "status": 200
+    },
+    {
+      "url": "https://res.mall.10010.cn/mall/scaffold-img/optionImage/分享_a2c22d47e87b8fb294588932e0bff6cc.png",
+      "sources": [
+        "storage/view/Home/Spread/product_show/com-xiaowai.blade.php"
+      ],
+      "ok": true,
+      "bytes": 294,
+      "sha256": "e8878fa6ab2d5d826b134d28e79dffa1502ed3751e9241c45a0c922a79bcf1f5",
+      "local_path": "attachments/external-files/a072874e98bddf46-分享_a2c22d47e87b8fb294588932e0bff6cc.png",
+      "method": "direct-encoded",
+      "error": null,
+      "attempts": 1,
+      "status": 200
+    },
+    {
+      "url": "https://res.mall.10010.cn/mall/scaffold-img/optionImage/分享_829e509a8749c951c881b8a31d891450.png",
+      "sources": [
+        "storage/view/Home/Spread/product_show/com-fuxiang.blade.php"
+      ],
+      "ok": true,
+      "bytes": 294,
+      "sha256": "e8878fa6ab2d5d826b134d28e79dffa1502ed3751e9241c45a0c922a79bcf1f5",
+      "local_path": "attachments/external-files/17569ecb4355f189-分享_829e509a8749c951c881b8a31d891450.png",
+      "method": "direct-encoded",
+      "error": null,
+      "attempts": 1,
+      "status": 200
+    },
+    {
+      "url": "https://res.mall.10010.cn/mall/scaffold-img/optionImage/分享_a8fa824c1af5c2058789b5ccd876b62b.png",
+      "sources": [
+        "storage/view/Home/Spread/product_show/com-bilibili.blade.php",
+        "storage/view/Home/Spread/product_show/com-dawangka.blade.php",
+        "storage/view/Home/Spread/product_show/com-tianshen.blade.php"
+      ],
+      "ok": true,
+      "bytes": 294,
+      "sha256": "e8878fa6ab2d5d826b134d28e79dffa1502ed3751e9241c45a0c922a79bcf1f5",
+      "local_path": "attachments/external-files/f72dc6fe15596947-分享_a8fa824c1af5c2058789b5ccd876b62b.png",
+      "method": "direct-encoded",
+      "error": null,
+      "attempts": 1,
+      "status": 200
+    },
+    {
+      "url": "https://res.mall.10010.cn/mall/scaffold-img/optionImage/分享_b2263b81a6759c5acdb9c6082f693a3b.png",
+      "sources": [
+        "storage/view/Home/Spread/product_show/com-mayibao.blade.php"
+      ],
+      "ok": true,
+      "bytes": 294,
+      "sha256": "e8878fa6ab2d5d826b134d28e79dffa1502ed3751e9241c45a0c922a79bcf1f5",
+      "local_path": "attachments/external-files/89a18880d02b11d2-分享_b2263b81a6759c5acdb9c6082f693a3b.png",
+      "method": "direct-encoded",
+      "error": null,
+      "attempts": 1,
+      "status": 200
+    },
+    {
+      "url": "https://res.mall.10010.cn/mall/scaffold-img/optionImage/卡面_2e6a2dfbdf88e403a33b222a7d95792e.png",
+      "sources": [
+        "storage/view/Home/Spread/product_show/com-dongwo.blade.php"
+      ],
+      "ok": true,
+      "bytes": 13654,
+      "sha256": "ec7f69b7eaaefce9902b3e7499e40411e4719a03c55a86163d701b6845c9dd24",
+      "local_path": "attachments/external-files/9e4017f3ae4b3fd4-卡面_2e6a2dfbdf88e403a33b222a7d95792e.png",
+      "method": "direct-encoded",
+      "error": null,
+      "attempts": 1,
+      "status": 200
+    },
+    {
+      "url": "https://res.mall.10010.cn/mall/scaffold-img/optionImage/地王卡_13970e72f45873cd7075a617b568a380.png",
+      "sources": [
+        "storage/view/Home/Spread/product_show/com-dawangka.blade.php"
+      ],
+      "ok": true,
+      "bytes": 7182,
+      "sha256": "2b528a290429557fcb9fea1e838466d8856a2f96d006afc57d0b3f29f9a22ed2",
+      "local_path": "attachments/external-files/7c9503a9fccf4206-地王卡_13970e72f45873cd7075a617b568a380.png",
+      "method": "direct-encoded",
+      "error": null,
+      "attempts": 1,
+      "status": 200
+    },
+    {
+      "url": "https://res.mall.10010.cn/mall/scaffold-img/optionImage/大王卡_9e5234fb834b8429494c15874b22a3a1.png",
+      "sources": [
+        "storage/view/Home/Spread/product_show/com-dawangka.blade.php"
+      ],
+      "ok": true,
+      "bytes": 5560,
+      "sha256": "dd9c4ae3e0a9cb84aca4bfce6378e58541810424a96ae3c1fe4b148cab0815cf",
+      "local_path": "attachments/external-files/a4d81dfa61ec20d3-大王卡_9e5234fb834b8429494c15874b22a3a1.png",
+      "method": "direct-encoded",
+      "error": null,
+      "attempts": 1,
+      "status": 200
+    },
+    {
+      "url": "https://res.mall.10010.cn/mall/scaffold-img/headImage/米粉卡和米粉卡Pro1029_01_eefd65cddfdce15d9db3fee50b60f290.jpg",
+      "sources": [
+        "storage/view/Home/Spread/product_show/com-mifen.blade.php"
+      ],
+      "ok": false,
+      "bytes": 0,
+      "sha256": null,
+      "local_path": null,
+      "method": null,
+      "error": "HTTP 404; wayback failed: HTTPError",
+      "attempts": 1,
+      "status": 404
+    },
+    {
+      "url": "https://res.mall.10010.cn/mall/scaffold-img/headImage/米粉卡和米粉卡Pro1029_02_78970c815ab6e5ff75032b62e906d211.jpg",
+      "sources": [
+        "storage/view/Home/Spread/product_show/com-mifen.blade.php"
+      ],
+      "ok": false,
+      "bytes": 0,
+      "sha256": null,
+      "local_path": null,
+      "method": null,
+      "error": "HTTP 404; wayback failed: HTTPError",
+      "attempts": 1,
+      "status": 404
+    },
+    {
+      "url": "https://res.mall.10010.cn/mall/scaffold-img/optionImage/天王卡_d1c2878545e4cd5d588eb2b7574dbf82.png",
+      "sources": [
+        "storage/view/Home/Spread/product_show/com-dawangka.blade.php"
+      ],
+      "ok": true,
+      "bytes": 6596,
+      "sha256": "5fe61d07d96d11d5a1f00091fd044450fb2661b733dfcc473c0e3575cb9344a0",
+      "local_path": "attachments/external-files/b75fc4ea9a5d178b-天王卡_d1c2878545e4cd5d588eb2b7574dbf82.png",
+      "method": "direct-encoded",
+      "error": null,
+      "attempts": 1,
+      "status": 200
+    },
+    {
+      "url": "https://res.mall.10010.cn/mall/scaffold-img/headImage/米粉卡和米粉卡Pro1029_03_844e8d20d0259ba72589a38f179a7042.jpg",
+      "sources": [
+        "storage/view/Home/Spread/product_show/com-mifen.blade.php"
+      ],
+      "ok": false,
+      "bytes": 0,
+      "sha256": null,
+      "local_path": null,
+      "method": null,
+      "error": "HTTP 404; wayback failed: HTTPError",
+      "attempts": 1,
+      "status": 404
+    },
+    {
+      "url": "https://res.mall.10010.cn/mall/scaffold-img/optionImage/米粉卡Pro_5fd0990c804f87d5cc620c188198ab6c.png",
+      "sources": [
+        "storage/view/Home/Spread/product_show/com-mifen.blade.php"
+      ],
+      "ok": true,
+      "bytes": 6692,
+      "sha256": "f70026568c8864dfbb4b61dfea9b92370f38ac8dfeb2bb5895b146f524d52a80",
+      "local_path": "attachments/external-files/83cd94ab6c72a6b1-米粉卡Pro_5fd0990c804f87d5cc620c188198ab6c.png",
+      "method": "direct-encoded",
+      "error": null,
+      "attempts": 1,
+      "status": 200
+    },
+    {
+      "url": "https://res.mall.10010.cn/mall/scaffold-img/optionImage/蚂蚁大宝卡_47c7574584378ecc5a9a6926aff047aa.png",
+      "sources": [
+        "storage/view/Home/Spread/product_show/com-mayibao.blade.php"
+      ],
+      "ok": true,
+      "bytes": 20082,
+      "sha256": "072ef688f240f616369c4446331c56d35df306a6e58bde038158b9490d79c3cd",
+      "local_path": "attachments/external-files/14f07a0659e2ef7e-蚂蚁大宝卡_47c7574584378ecc5a9a6926aff047aa.png",
+      "method": "direct-encoded",
+      "error": null,
+      "attempts": 1,
+      "status": 200
+    },
+    {
+      "url": "https://res.mall.10010.cn/mall/scaffold-img/optionImage/蚂蚁国宝卡_77122df93d5d2550d18a54d78c6fb3f6.png",
+      "sources": [
+        "storage/view/Home/Spread/product_show/com-mayibao.blade.php"
+      ],
+      "ok": true,
+      "bytes": 15218,
+      "sha256": "bed63f5f28a7bb90bf40f730d271ea14fc1092598e58be8548391435bff2cc63",
+      "local_path": "attachments/external-files/e236b73050521615-蚂蚁国宝卡_77122df93d5d2550d18a54d78c6fb3f6.png",
+      "method": "direct-encoded",
+      "error": null,
+      "attempts": 1,
+      "status": 200
+    },
+    {
+      "url": "public/doc/adminOauth.png",
+      "sources": [
+        "README.md"
+      ],
+      "ok": false,
+      "bytes": 0,
+      "sha256": null,
+      "local_path": null,
+      "method": null,
+      "error": "ValueError: unknown url type: 'public/doc/adminOauth.png'",
+      "attempts": 2,
+      "status": null
+    },
+    {
+      "url": "public/doc/adminPromoCodeReporter.png",
+      "sources": [
+        "README.md"
+      ],
+      "ok": false,
+      "bytes": 0,
+      "sha256": null,
+      "local_path": null,
+      "method": null,
+      "error": "ValueError: unknown url type: 'public/doc/adminPromoCodeReporter.png'",
+      "attempts": 2,
+      "status": null
+    },
+    {
+      "url": "public/doc/agent.png",
+      "sources": [
+        "README.md"
+      ],
+      "ok": false,
+      "bytes": 0,
+      "sha256": null,
+      "local_path": null,
+      "method": null,
+      "error": "ValueError: unknown url type: 'public/doc/agent.png'",
+      "attempts": 2,
+      "status": null
+    },
+    {
+      "url": "public/doc/catch.png",
+      "sources": [
+        "README.md"
+      ],
+      "ok": false,
+      "bytes": 0,
+      "sha256": null,
+      "local_path": null,
+      "method": null,
+      "error": "ValueError: unknown url type: 'public/doc/catch.png'",
+      "attempts": 2,
+      "status": null
+    },
+    {
+      "url": "public/doc/jiagou.jpg",
+      "sources": [
+        "README.md"
+      ],
+      "ok": false,
+      "bytes": 0,
+      "sha256": null,
+      "local_path": null,
+      "method": null,
+      "error": "ValueError: unknown url type: 'public/doc/jiagou.jpg'",
+      "attempts": 2,
+      "status": null
+    },
+    {
+      "url": "public/doc/order.png",
+      "sources": [
+        "README.md"
+      ],
+      "ok": false,
+      "bytes": 0,
+      "sha256": null,
+      "local_path": null,
+      "method": null,
+      "error": "ValueError: unknown url type: 'public/doc/order.png'",
+      "attempts": 2,
+      "status": null
+    },
+    {
+      "url": "public/doc/reporter.png",
+      "sources": [
+        "README.md"
+      ],
+      "ok": false,
+      "bytes": 0,
+      "sha256": null,
+      "local_path": null,
+      "method": null,
+      "error": "ValueError: unknown url type: 'public/doc/reporter.png'",
+      "attempts": 2,
+      "status": null
+    },
+    {
+      "url": "public/doc/saleGoods.png",
+      "sources": [
+        "README.md"
+      ],
+      "ok": false,
+      "bytes": 0,
+      "sha256": null,
+      "local_path": null,
+      "method": null,
+      "error": "ValueError: unknown url type: 'public/doc/saleGoods.png'",
+      "attempts": 2,
+      "status": null
+    },
+    {
+      "url": "public/doc/shop.png",
+      "sources": [
+        "README.md"
+      ],
+      "ok": false,
+      "bytes": 0,
+      "sha256": null,
+      "local_path": null,
+      "method": null,
+      "error": "ValueError: unknown url type: 'public/doc/shop.png'",
+      "attempts": 2,
+      "status": null
+    },
+    {
+      "url": "public/doc/前言-主控台.png",
+      "sources": [
+        "README.md"
+      ],
+      "ok": false,
+      "bytes": 0,
+      "sha256": null,
+      "local_path": null,
+      "method": null,
+      "error": "ValueError: unknown url type: 'public/doc/%E5%89%8D%E8%A8%80-%E4%B8%BB%E6%8E%A7%E5%8F%B0.png'",
+      "attempts": 2,
+      "status": null
+    }
+  ]
+}

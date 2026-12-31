@@ -1,0 +1,175 @@
+{
+  "generated_at": "2026-12-31T17:50:56.769021+00:00",
+  "repo": "Xihuan520/hyperf-iot",
+  "release_tag": "archive-20270101-014219",
+  "release_url": "https://github.com/Xihuan520/hyperf-iot/releases/tag/archive-20270101-014219",
+  "release_asset_count": 10,
+  "assets": [
+    {
+      "name": "hyperf-iot-all-refs-20270101-014219.bundle",
+      "size": 12544358,
+      "sha256": "4afe2661ac381ddee32624aefbeb035a87803db3a02f8d6a91222087f72fbe74",
+      "remote_digest": "sha256:4afe2661ac381ddee32624aefbeb035a87803db3a02f8d6a91222087f72fbe74",
+      "hash_ok": true
+    },
+    {
+      "name": "hyperf-iot-mirror-metadata-20270101-014219.tar.gz",
+      "size": 2576620,
+      "sha256": "f37c809ecf9c7208010280121d2596adaa3c8891adbe8c874d6275b3876f1ea9",
+      "remote_digest": "sha256:f37c809ecf9c7208010280121d2596adaa3c8891adbe8c874d6275b3876f1ea9",
+      "hash_ok": true
+    },
+    {
+      "name": "hyperf-iot-mirror-metadata-final-20270101-014219.tar.gz",
+      "size": 2579152,
+      "sha256": "940f489c26505e4ead59feefefd3f45992fcc304bddae9226fb0f96e5b7bbaa0",
+      "remote_digest": "sha256:940f489c26505e4ead59feefefd3f45992fcc304bddae9226fb0f96e5b7bbaa0",
+      "hash_ok": true
+    },
+    {
+      "name": "hyperf-iot-source-20270101-014219.tar.gz",
+      "size": 11393919,
+      "sha256": "94e4374b49eb3509813d766715fe626cf50b4b86c625a3a6f9b39511af3746cd",
+      "remote_digest": "sha256:94e4374b49eb3509813d766715fe626cf50b4b86c625a3a6f9b39511af3746cd",
+      "hash_ok": true
+    },
+    {
+      "name": "MIRROR-FINAL.md",
+      "size": 3181,
+      "sha256": "c05179e8f8b099a57effb457a4727e6435b523fd2b32383f5a07e83dc327552e",
+      "remote_digest": "sha256:c05179e8f8b099a57effb457a4727e6435b523fd2b32383f5a07e83dc327552e",
+      "hash_ok": true
+    },
+    {
+      "name": "RELEASE-NOTES-final.md",
+      "size": 959,
+      "sha256": "c9a96adbe7a4fe993d235652cf6d2de3434554c3a951b6e28ad2565a7797601a",
+      "remote_digest": "sha256:c9a96adbe7a4fe993d235652cf6d2de3434554c3a951b6e28ad2565a7797601a",
+      "hash_ok": true
+    },
+    {
+      "name": "RELEASE-NOTES.md",
+      "size": 959,
+      "sha256": "c9a96adbe7a4fe993d235652cf6d2de3434554c3a951b6e28ad2565a7797601a",
+      "remote_digest": "sha256:c9a96adbe7a4fe993d235652cf6d2de3434554c3a951b6e28ad2565a7797601a",
+      "hash_ok": true
+    },
+    {
+      "name": "SHA256SUMS-FINAL.txt",
+      "size": 379,
+      "sha256": "7cb65366249e8147ec560fefa196a512e03ceba3d52a599c90ca201a0d2f68c0",
+      "remote_digest": "sha256:7cb65366249e8147ec560fefa196a512e03ceba3d52a599c90ca201a0d2f68c0",
+      "hash_ok": true
+    },
+    {
+      "name": "SHA256SUMS.txt",
+      "size": 423,
+      "sha256": "0b14e5fe9115f0fdcbe8df49158988962878fd26313f91507e44d221fa1c917d",
+      "remote_digest": "sha256:0b14e5fe9115f0fdcbe8df49158988962878fd26313f91507e44d221fa1c917d",
+      "hash_ok": true
+    },
+    {
+      "name": "VERIFY.json",
+      "size": 1273,
+      "sha256": "2828192c8b7ff0747f7557609cc035e7fab773b1d97c41d29e7d21e4e36dbf2c",
+      "remote_digest": "sha256:2828192c8b7ff0747f7557609cc035e7fab773b1d97c41d29e7d21e4e36dbf2c",
+      "hash_ok": true
+    }
+  ],
+  "checksums_initial": {
+    "present": true,
+    "ok": [
+      "hyperf-iot-all-refs-20270101-014219.bundle",
+      "hyperf-iot-mirror-metadata-20270101-014219.tar.gz",
+      "hyperf-iot-source-20270101-014219.tar.gz",
+      "RELEASE-NOTES.md"
+    ],
+    "failed": [],
+    "missing": []
+  },
+  "checksums_final": {
+    "present": true,
+    "ok": [
+      "hyperf-iot-mirror-metadata-final-20270101-014219.tar.gz",
+      "MIRROR-FINAL.md",
+      "RELEASE-NOTES-final.md",
+      "VERIFY.json"
+    ],
+    "failed": [],
+    "missing": []
+  },
+  "git": {
+    "upstream_heads": 4,
+    "upstream_tags": 1,
+    "remote_heads": 7,
+    "remote_tags": 1,
+    "mismatches": [],
+    "missing_remote": [],
+    "unexpected_extra": [],
+    "pr_mapping": [
+      {
+        "source": "refs/pull/1/head",
+        "mapped_branch": "refs/heads/pr/1",
+        "sha": "f3383c946367bb934ea3a049c42b9fec0104bc6c",
+        "remote_sha": "f3383c946367bb934ea3a049c42b9fec0104bc6c",
+        "match": true
+      },
+      {
+        "source": "refs/pull/1/merge",
+        "mapped_branch": "refs/heads/pr/1-merge",
+        "sha": "30031b7b584aa25e03d39dde2cc22f9a6ae9eec8",
+        "remote_sha": "30031b7b584aa25e03d39dde2cc22f9a6ae9eec8",
+        "match": true
+      }
+    ],
+    "pr_all_match": true,
+    "note": "pr/N 与 pr/N-merge 是 GitHub 不允许直接推送 refs/pull/* 的镜像映射；archive-* 是归档 Release 标签；均为预期的镜像生成物。"
+  },
+  "attachments": {
+    "github_candidate": {
+      "total": 1,
+      "ok": 0,
+      "failed": 1,
+      "detail": "唯一 404 是 Dockerfile 中的 shell 模板变量 https://github.com/composer/composer/releases/download/$...，并非真实附件。"
+    },
+    "external_first_pass": {
+      "urls": 1387,
+      "candidates": 1,
+      "ok": 0,
+      "bytes": 0
+    },
+    "external_retry": {
+      "retried": 150,
+      "recovered": 116,
+      "still_failed": 34,
+      "categories": {
+        "dead_origin_and_no_archive": 23,
+        "malformed_extracted_url": 11
+      },
+      "note": "中文文件名 URL 已做百分号编码后补抓；剩余为源站已删除且 Wayback 无快照的第三方图片，以及从 JS 片段误提取的畸形 URL，均保留失败记录。"
+    },
+    "external_files_on_disk": 239
+  },
+  "features": {
+    "wiki": "上游 Wiki 未初始化（wiki.git 不可用），无页面可镜像；已在 metadata/wiki 留痕。",
+    "pages": {
+      "enabled": true,
+      "url": "https://xihuan520.github.io/hyperf-iot/",
+      "source_branch": "gh-pages"
+    },
+    "topics": [
+      "eaop",
+      "haoka",
+      "hyperf",
+      "hyperf-admin",
+      "php",
+      "primevue",
+      "swoole",
+      "vue",
+      "zop"
+    ],
+    "default_branch": "master",
+    "license": "Apache-2.0"
+  },
+  "conclusion": "PASS"
+}
