@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-31T17:43:26.551484+00:00",
-  "source_files_scanned": 415,
-  "urls_total": 1387,
-  "candidate_attachments": 1,
+  "generated_at": "2026-12-31T20:42:53.586972+00:00",
+  "source_files_scanned": 421,
+  "urls_total": 1419,
+  "candidate_attachments": 2,
   "downloaded_or_cached": 0,
-  "failed": 1,
+  "failed": 2,
   "bytes": 0,
   "attachments": [
     {
@@ -22,8 +22,26 @@
       "content_type": null,
       "attempts": 1,
       "ok": false,
-      "fetched_at": "2026-12-31T17:43:25.903573+00:00",
+      "fetched_at": "2026-12-31T20:42:39.558444+00:00",
       "error": "HTTP 404: Not Found"
+    },
+    {
+      "url": "https://github.com/composer/composer/releases/download/$...，并非真实附件。",
+      "url_sha1_16": "a41321c6586f8a0e",
+      "classification": "github-attachment",
+      "sources": [
+        "VERIFY-RECHECK.json"
+      ],
+      "labels": [],
+      "local_path": "files/a41321c6586f8a0e-并非真实附件",
+      "bytes": 0,
+      "sha256": null,
+      "status": null,
+      "content_type": null,
+      "attempts": 4,
+      "ok": false,
+      "fetched_at": "2026-12-31T20:42:39.558951+00:00",
+      "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 45-52: ordinal not in range(128)"
     }
   ]
 }

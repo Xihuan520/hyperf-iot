@@ -1,24 +1,23 @@
 {
-  "generated_at": "2026-12-31T17:46:21.785535+00:00",
+  "generated_at": "2026-12-31T20:46:20.909452+00:00",
   "git": {
-    "local_count": 4,
-    "remote_count": 6,
+    "local_count": 8,
+    "remote_count": 8,
     "mismatches": [],
     "missing_remote": [],
-    "extra_remote": [
-      "refs/heads/pr/1",
-      "refs/heads/pr/1-merge"
+    "extra_remote": [],
+    "ancestor_commits": [
+      {
+        "ref": "refs/heads/master",
+        "local": "407a4e269552d16efeda1862eaac5d3b47cb0529",
+        "remote": "82dc02e26849663989c2d997ef71db19ad1bb34b"
+      }
     ]
   },
   "checksums": {
-    "ok": 0,
+    "ok": 4,
     "failed": [],
-    "missing": [
-      "./hyperf-iot-all-refs-20270101-014219.bundle",
-      "./hyperf-iot-mirror-metadata-20270101-014219.tar.gz",
-      "./hyperf-iot-source-20270101-014219.tar.gz",
-      "./RELEASE-NOTES.md"
-    ]
+    "missing": []
   },
   "release_assets": {
     "local_count": 5,
@@ -28,7 +27,7 @@
   },
   "bundle_verify": {
     "ok": true,
-    "output": "The bundle contains these 6 refs:\nf3383c946367bb934ea3a049c42b9fec0104bc6c refs/heads/bufanyun-patch-1\n7976a62936b20e013fe347317d4e0877f2c70a46 refs/heads/gh-pages\neb876f53c9f07d96d5f75cf8d6305d77ac0cc650 refs/heads/main\n407a4e269552d16efeda1862eaac5d3b47cb0529 refs/heads/master\nf3383c946367bb934ea3a049c42b9fec0104bc6c refs/pull/1/head\n30031b7b584aa25e03d39dde2cc22f9a6ae9eec8 refs/pull/1/merge\nThe bundle records a complete history.\n/home/user/hyperf-iot-mirror-20270101/archive/20270101-014219/hyperf-iot-all-refs-20270101-014219.bundle is okay"
+    "output": "The bundle contains these 8 refs:\nf3383c946367bb934ea3a049c42b9fec0104bc6c refs/heads/bufanyun-patch-1\n7976a62936b20e013fe347317d4e0877f2c70a46 refs/heads/gh-pages\neb876f53c9f07d96d5f75cf8d6305d77ac0cc650 refs/heads/main\n407a4e269552d16efeda1862eaac5d3b47cb0529 refs/heads/master\n82dc02e26849663989c2d997ef71db19ad1bb34b refs/heads/mirror/archive\n407a4e269552d16efeda1862eaac5d3b47cb0529 refs/tags/archive-20270101-014219\nf3383c946367bb934ea3a049c42b9fec0104bc6c refs/pull/1/head\n30031b7b584aa25e03d39dde2cc22f9a6ae9eec8 refs/pull/1/merge\nThe bundle records a complete history.\n/home/user/hyperf-iot-mirror-20270101/archive/finalrepair-20270101-044154/hyperf-iot-all-refs-finalrepair-20270101-044154.bundle is okay"
   },
-  "ok": false
+  "ok": true
 }
