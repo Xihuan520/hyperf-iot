@@ -1,0 +1,22 @@
+{
+  "repo": "hyperf-iot",
+  "target": "Xihuan520/hyperf-iot",
+  "run_id": "finalrepair-20270101-044154",
+  "status": "complete-with-external-unavailable",
+  "verify_ok": true,
+  "release_url": "https://github.com/Xihuan520/hyperf-iot/releases/tag/archive-finalrepair-20270101-044154",
+  "git_metadata_sync": {
+    "completed": true,
+    "method": "new metadata commit based on existing remote master/mirror refs; no force push, no deletion, no history rewrite",
+    "master_at_sync_start": "9e32fb08fe278533010ca509e44f2bba257ccd26",
+    "mirror_archive_at_sync_start": "d39d977006bbcfdc784bc31c6798e1a9c5161aaa",
+    "release_tag": "archive-finalrepair-20270101-044154",
+    "release_url": "https://github.com/Xihuan520/hyperf-iot/releases/tag/archive-finalrepair-20270101-044154"
+  },
+  "known_unavailable": {
+    "third_party_media_still_failed": 34,
+    "github_attachment_template_urls": 2,
+    "note": "These are not Git objects, Releases, or recoverable GitHub asset downloads; original URLs, HTTP errors and retry results are preserved."
+  },
+  "generated_at": "2026-12-31T20:48:35.190762+00:00"
+}
